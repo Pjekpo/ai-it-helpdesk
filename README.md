@@ -140,7 +140,7 @@ Flyway creates the `tickets` table on first start.
 ### One-time setup
 
 1. Create an Azure DevOps organisation and project.
-2. Request the free parallel job grant at https://aka.ms/azpipelines-parallelism-request. A new organisation cannot run Microsoft-hosted agents until Microsoft approves it.
+2. Open Organization settings > Billing, select "Set up billing" and link your Azure subscription. The free Microsoft-hosted parallel job (1,800 minutes a month for private projects) is then granted automatically. Check it under Organization settings > Pipelines > Parallel jobs.
 3. In Pipelines, create a new pipeline, choose this repo, then choose "Existing Azure Pipelines YAML file" and select `/azure-pipelines.yml`.
 
 To switch on the Deploy stage:
