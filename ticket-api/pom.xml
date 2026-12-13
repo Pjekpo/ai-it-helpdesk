@@ -36,6 +36,11 @@
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-actuator</artifactId>
         </dependency>
+        <!-- HTTP client for the Azure OpenAI and Azure AI Search REST APIs -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-restclient</artifactId>
+        </dependency>
         <!-- Swagger UI and the OpenAPI file the Power Automate custom connector will import -->
         <dependency>
             <groupId>org.springdoc</groupId>

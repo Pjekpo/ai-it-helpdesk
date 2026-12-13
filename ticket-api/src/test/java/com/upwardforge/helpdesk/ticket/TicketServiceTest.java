@@ -196,4 +196,31 @@ class TicketServiceTest {
         assertThat(result.totalItems()).isEqualTo(6);
         assertThat(result.totalPages()).isEqualTo(2);
     }
+
+    @Test
+    void applyAiTriageSavesTheAiResultOnTheTicket() {
+        Ticket ticket = existingTicket();
+        when(tickets.findById(5L)).thenReturn(Optional.of(ticket));
+        saveReturnsWhatItIsGiven();
+
+        TicketResponse response = service.applyAiTriage(5, TicketCategory.NETWORK_VPN, TicketPriority.HIGH,
+                "1. Reconnect the VPN.", List.of("vpn-cannot-connect"));
+
+        verify(tickets).save(ticket);
+        assertThat(response.triageSource()).isEqualTo(TriageSource.AI);
+        assertThat(response.kbArticles()).containsExactly("vpn-cannot-connect");
+        assertThat(response.category()).isEqualTo(TicketCategory.NETWORK_VPN);
+        assertThat(response.priority()).isEqualTo(TicketPriority.HIGH);
+        assertThat(response.suggestedFix()).isEqualTo("1. Reconnect the VPN.");
+    }
+
+    @Test
+    void applyAiTriageOnAnUnknownTicketSavesNothing() {
+        when(tickets.findById(404L)).thenReturn(Optional.empty());
+
+        assertThatThrownBy(() -> service.applyAiTriage(404, TicketCategory.OTHER, TicketPriority.LOW, "Fix",
+                List.of()))
+                .isInstanceOf(TicketNotFoundException.class);
+        verify(tickets, never()).save(any());
+    }
 }

@@ -15,6 +15,8 @@ import org.springframework.web.bind.annotation.RestControllerAdvice;
 import org.springframework.web.context.request.WebRequest;
 import org.springframework.web.servlet.mvc.method.annotation.ResponseEntityExceptionHandler;
 
+import com.upwardforge.helpdesk.ai.AiNotConfiguredException;
+import com.upwardforge.helpdesk.ai.AiServiceException;
 import com.upwardforge.helpdesk.security.InvalidApiKeyException;
 import com.upwardforge.helpdesk.ticket.InvalidTicketStateException;
 import com.upwardforge.helpdesk.ticket.TicketNotFoundException;
@@ -41,6 +43,18 @@ public class ApiExceptionHandler extends ResponseEntityExceptionHandler {
     @ExceptionHandler(InvalidApiKeyException.class)
     ProblemDetail handleInvalidApiKey(InvalidApiKeyException ex) {
         return ProblemDetail.forStatusAndDetail(HttpStatus.UNAUTHORIZED, ex.getMessage());
+    }
+
+    @ExceptionHandler(AiNotConfiguredException.class)
+    ProblemDetail handleAiNotConfigured(AiNotConfiguredException ex) {
+        return ProblemDetail.forStatusAndDetail(HttpStatus.SERVICE_UNAVAILABLE, ex.getMessage());
+    }
+
+    /** The caller gets a short reason. The full error goes to the server log for whoever runs the API. */
+    @ExceptionHandler(AiServiceException.class)
+    ProblemDetail handleAiFailure(AiServiceException ex) {
+        logger.warn("AI triage failed: " + ex.getMessage(), ex);
+        return ProblemDetail.forStatusAndDetail(HttpStatus.BAD_GATEWAY, ex.getMessage());
     }
 
     /** Adds an "errors" object listing each invalid field and why it was rejected. */

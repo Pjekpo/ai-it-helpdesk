@@ -1,12 +1,14 @@
 package com.upwardforge.helpdesk.ticket.dto;
 
 import java.time.Instant;
+import java.util.List;
 
 import com.upwardforge.helpdesk.ticket.EscalationLevel;
 import com.upwardforge.helpdesk.ticket.Ticket;
 import com.upwardforge.helpdesk.ticket.TicketCategory;
 import com.upwardforge.helpdesk.ticket.TicketPriority;
 import com.upwardforge.helpdesk.ticket.TicketStatus;
+import com.upwardforge.helpdesk.ticket.TriageSource;
 
 /** The ticket as the API returns it, including whether either deadline has been missed. */
 public record TicketResponse(
@@ -21,6 +23,8 @@ public record TicketResponse(
         EscalationLevel escalationLevel,
         String assignedTo,
         String suggestedFix,
+        TriageSource triageSource,
+        List<String> kbArticles,
         String resolutionNotes,
         Instant createdAt,
         Instant updatedAt,
@@ -44,6 +48,8 @@ public record TicketResponse(
                 ticket.getEscalationLevel(),
                 ticket.getAssignedTo(),
                 ticket.getSuggestedFix(),
+                ticket.getTriageSource(),
+                ticket.getKbArticleIds(),
                 ticket.getResolutionNotes(),
                 ticket.getCreatedAt(),
                 ticket.getUpdatedAt(),

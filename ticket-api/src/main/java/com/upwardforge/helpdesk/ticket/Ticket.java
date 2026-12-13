@@ -1,6 +1,7 @@
 package com.upwardforge.helpdesk.ticket;
 
 import java.time.Instant;
+import java.util.List;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
@@ -61,6 +62,15 @@ public class Ticket {
     @Column(length = 4000)
     private String suggestedFix;
 
+    /** Who triaged the ticket: a person or the AI. Null until it has been triaged. */
+    @Enumerated(EnumType.STRING)
+    @Column(length = 10)
+    private TriageSource triageSource;
+
+    /** Ids of the knowledge base articles the AI used, separated by commas. Null if there are none. */
+    @Column(length = 500)
+    private String kbArticles;
+
     @Column(length = 4000)
     private String resolutionNotes;
 
@@ -100,11 +110,24 @@ public class Ticket {
         return ticket;
     }
 
-    /** Records the triage result. Changing the priority moves the deadlines. */
+    /** Records a triage done by a person. Changing the priority moves the deadlines. */
     public void triage(TicketCategory category, TicketPriority priority, String suggestedFix, Instant now) {
+        applyTriage(category, priority, suggestedFix, TriageSource.MANUAL, List.of(), now);
+    }
+
+    /** Records a triage done by the AI, with the knowledge base articles its fix came from. */
+    public void triageWithAi(TicketCategory category, TicketPriority priority, String suggestedFix,
+                             List<String> kbArticleIds, Instant now) {
+        applyTriage(category, priority, suggestedFix, TriageSource.AI, kbArticleIds, now);
+    }
+
+    private void applyTriage(TicketCategory category, TicketPriority priority, String suggestedFix,
+                             TriageSource source, List<String> kbArticleIds, Instant now) {
         requireNotResolved("triaged");
         this.category = category;
         this.suggestedFix = suggestedFix;
+        this.triageSource = source;
+        this.kbArticles = kbArticleIds.isEmpty() ? null : String.join(",", kbArticleIds);
         applyPriority(priority);
         this.updatedAt = now;
     }
@@ -212,6 +235,15 @@ public class Ticket {
 
     public String getSuggestedFix() {
         return suggestedFix;
+    }
+
+    public TriageSource getTriageSource() {
+        return triageSource;
+    }
+
+    /** The knowledge base article ids the AI used. Empty if there are none. */
+    public List<String> getKbArticleIds() {
+        return kbArticles == null ? List.of() : List.of(kbArticles.split(","));
     }
 
     public String getResolutionNotes() {

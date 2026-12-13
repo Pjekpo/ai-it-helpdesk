@@ -126,4 +126,19 @@ class TicketRepositoryTest {
         assertThat(titlesMatching(null, null, null, "%")).containsExactly("Disk at 100% on the file server");
         assertThat(titlesMatching(null, null, null, "_")).containsExactly("Shared drive is slow");
     }
+
+    @Test
+    void savesTheAiTriageAndReadsItBack() {
+        Ticket ticket = save("Printer offline", "The office printer shows as offline.", TicketPriority.MEDIUM,
+                RAISED_AT);
+        ticket.triageWithAi(TicketCategory.PRINTING, TicketPriority.HIGH, "1. Restart the print spooler.",
+                List.of("printer-offline", "printer-add-network"), RAISED_AT.plus(Duration.ofMinutes(2)));
+        entityManager.flush();
+        entityManager.clear();
+
+        Ticket found = tickets.findById(ticket.getId()).orElseThrow();
+
+        assertThat(found.getTriageSource()).isEqualTo(TriageSource.AI);
+        assertThat(found.getKbArticleIds()).containsExactly("printer-offline", "printer-add-network");
+    }
 }

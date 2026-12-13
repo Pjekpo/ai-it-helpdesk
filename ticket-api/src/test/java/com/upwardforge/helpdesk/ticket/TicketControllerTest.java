@@ -46,7 +46,8 @@ class TicketControllerTest {
     private static TicketResponse ticket(long id, TicketStatus status, EscalationLevel level) {
         return new TicketResponse(id, "Cannot sign in to Outlook", "Outlook keeps asking for my password.",
                 "Amara Lewis", "amara@example.com", TicketCategory.EMAIL, TicketPriority.HIGH, status, level,
-                null, null, null, RAISED_AT, RAISED_AT, RAISED_AT.plusSeconds(3600), RAISED_AT.plusSeconds(28800),
+                null, null, null, List.of(), null, RAISED_AT, RAISED_AT, RAISED_AT.plusSeconds(3600),
+                RAISED_AT.plusSeconds(28800),
                 null, null, false, false);
     }
 

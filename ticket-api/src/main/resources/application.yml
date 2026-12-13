@@ -22,3 +22,19 @@ spring:
 helpdesk:
   # Blank switches the API key check off. The azure profile sets a real key.
   api-key: ""
+  # AI triage. Every value comes from an environment variable, in every profile.
+  # If any of them is blank, AI triage answers "503 not configured" and the rest of the API works as normal.
+  # scripts/deploy_ai.py creates the Azure resources and sets these on the web app.
+  ai:
+    openai:
+      endpoint: ${AZURE_OPENAI_ENDPOINT:}
+      api-key: ${AZURE_OPENAI_API_KEY:}
+      chat-deployment: ${AZURE_OPENAI_CHAT_DEPLOYMENT:}
+      embedding-deployment: ${AZURE_OPENAI_EMBEDDING_DEPLOYMENT:}
+      # Only for reasoning models (the GPT-5 family). Leave blank for other models.
+      reasoning-effort: ${AZURE_OPENAI_REASONING_EFFORT:}
+    search:
+      endpoint: ${AZURE_SEARCH_ENDPOINT:}
+      # A query key is enough. The API only reads the index.
+      api-key: ${AZURE_SEARCH_API_KEY:}
+      index: ${AZURE_SEARCH_INDEX:}

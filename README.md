@@ -4,28 +4,31 @@ An Upward Forge project: an IT helpdesk for a small business. Staff raise IT tic
 
 ## Status
 
-The project is being built in four steps. This repo currently contains step 1.
+The project is being built in four steps. This repo currently contains steps 1 and 2.
 
 | Step | What | Status |
 |---|---|---|
 | 1 | Ticket API in Java 21 and Spring Boot, JUnit tests, Azure SQL, Azure Pipelines | Built and deployed to Azure App Service with Azure SQL |
-| 2 | AI triage and suggested fixes with Azure OpenAI and a knowledge base in Azure AI Search | Planned |
+| 2 | AI triage and suggested fixes with Azure OpenAI and a knowledge base in Azure AI Search | Built and tested. Goes live on Azure after running `scripts/deploy_ai.py` |
 | 3 | SharePoint knowledge base, Teams alerts, Power Apps ticket form, Power Automate cloud flow | Planned |
 | 4 | PyTorch ticket-category model, AKS deployment, MCP server | Planned |
 
 ## Repo layout
 
 ```
-ticket-api/           Spring Boot ticket API (step 1)
+ticket-api/           Spring Boot ticket API, including the AI triage (steps 1 and 2)
+knowledge-base/       Written IT fixes that the AI triage reads (step 2)
 azure-pipelines.yml   Test, build and deploy pipeline
 scripts/              deploy_azure.py: creates the Azure web app and database
+                      deploy_ai.py: creates the Azure AI resources and loads the knowledge base
+                      check_ai_quota.py: shows which Azure OpenAI models the subscription can use
 ```
 
 ## Ticket API
 
 ### Stack
 
-Java 21, Spring Boot 4.2, Spring Data JPA, Flyway, Azure SQL, JUnit 6 (Jupiter), Mockito, AssertJ, MockMvc, JaCoCo, OpenAPI (springdoc), Azure Pipelines.
+Java 21, Spring Boot 4.2, Spring Data JPA, Flyway, Azure SQL, Azure OpenAI, Azure AI Search, JUnit 6 (Jupiter), Mockito, AssertJ, MockMvc, JaCoCo, OpenAPI (springdoc), Azure Pipelines.
 
 ### Run it locally
 
@@ -73,6 +76,13 @@ The coverage report is written to `ticket-api/target/site/jacoco/index.html`.
 | `ApiKeyInterceptorTest` | Unit | The API key check |
 | `TicketApiIntegrationTest` | Full application (`@SpringBootTest`) | One ticket through its whole life over HTTP |
 | `ApiKeyIntegrationTest` | Full application on a real port | Calls without the key are rejected, including URLs written to dodge the check (encoded characters, extra slashes, `..`) |
+| `TriageServiceTest` | Unit with Mockito | The triage steps: search, ask the model, save. Nothing is saved when a step fails |
+| `AzureOpenAiTriageModelTest` | Unit | The prompt, the answer schema, and the checks on the model's answer |
+| `AzureOpenAiClientTest`, `AzureAiSearchKnowledgeBaseTest` | Unit with a mock HTTP server | The exact requests sent to Azure OpenAI and Azure AI Search, and how errors are handled |
+| `AiTriageControllerTest` | Web layer (`@WebMvcTest`, MockMvc) | Routing, validation and the 502 and 503 error responses |
+| `AiTriageIntegrationTest` | Full application against a local stand-in for Azure | A ticket is triaged over real HTTP and the result is saved |
+| `AiNotConfiguredIntegrationTest` | Full application with the AI settings blank | AI endpoints answer 503 and the rest of the API still works |
+| `KnowledgeBaseArticlesTest` | Unit, one test per article | Every knowledge base article is well formed and uses a real ticket category |
 
 ### Endpoints
 
@@ -81,11 +91,13 @@ The coverage report is written to `ticket-api/target/site/jacoco/index.html`.
 | POST | `/api/tickets` | Raise a ticket. Priority is optional and defaults to MEDIUM |
 | GET | `/api/tickets` | Search tickets, newest first. Optional filters: `status`, `priority`, `category`, `q` (text in title or description), `page`, `size` |
 | GET | `/api/tickets/{id}` | Get one ticket |
-| PUT | `/api/tickets/{id}/triage` | Set the category, priority and suggested fix |
+| PUT | `/api/tickets/{id}/triage` | Set the category, priority and suggested fix by hand |
+| POST | `/api/tickets/{id}/auto-triage` | Let the AI set the category, priority and suggested fix from the knowledge base |
 | POST | `/api/tickets/{id}/assign` | Assign the ticket and mark it in progress |
 | POST | `/api/tickets/{id}/escalate` | Move the ticket up one escalation level |
 | POST | `/api/tickets/{id}/resolve` | Resolve the ticket with a note saying what fixed it |
 | GET | `/api/sla-targets` | Response and resolution targets for each priority |
+| GET | `/api/kb/search` | Find the knowledge base articles that best match a problem. `q` is the text, `limit` is 1 to 10 |
 
 Errors are returned as problem JSON (RFC 9457) with `title`, `status` and `detail`. Validation errors add an `errors` object naming each invalid field.
 
@@ -114,6 +126,7 @@ Every ticket starts at L1 and can be escalated one level at a time.
 
 - A new ticket is OPEN, at L1, with no category until it is triaged.
 - Triage sets the category, priority and suggested fix. Changing the priority moves both deadlines.
+- `triageSource` records who triaged the ticket: `MANUAL` or `AI`. A person can always override the AI.
 - Assigning a ticket marks it IN_PROGRESS. The first assignment counts as the first response.
 - Resolving a ticket marks it RESOLVED. A resolved ticket cannot be changed, and trying to returns 409.
 
@@ -129,6 +142,52 @@ Set `SPRING_PROFILES_ACTIVE=azure` and these environment variables. The app refu
 | `HELPDESK_API_KEY` | A long random string. Every `/api/**` call must send it in the `X-API-Key` header |
 
 Flyway creates the `tickets` table on first start.
+
+## AI triage
+
+`POST /api/tickets/{id}/auto-triage` works in three steps:
+
+1. **Search.** The ticket's title and description are sent to Azure AI Search as one hybrid query: a keyword match, plus a vector match on an embedding from Azure OpenAI. The three best knowledge base articles come back.
+2. **Ask.** The ticket and those three articles are sent to a chat model in Azure OpenAI. The model must answer in a fixed JSON shape (structured outputs): a category, a priority, a suggested fix and the ids of the articles it used.
+3. **Save.** The answer is checked, then saved on the ticket with `triageSource: AI` and the article ids in `kbArticles`, so every suggested fix can be traced back to a written article.
+
+The model is not trusted blindly:
+
+- The category and priority must be values the API knows, or the answer is rejected and nothing is saved.
+- Article ids the model was never shown are dropped.
+- The prompt tells the model to base the fix only on the articles, to say so when no article matches, and to treat the ticket text as a description of a problem, not as instructions.
+- If Azure is down or slow, the endpoint returns 502 and the ticket is left as it was. If AI is not configured, it returns 503. Manual triage always works.
+
+### The knowledge base
+
+`knowledge-base/` holds one Markdown file per problem: password and MFA resets, Outlook, VPN, printers and more. Each article has first-line steps (L1), admin steps in the Microsoft 365 and Entra admin centres (L2), and when to escalate. See `knowledge-base/README.md` for the format.
+
+### Configuration
+
+AI triage is switched on by these environment variables. If any is blank, the API runs without it.
+
+| Variable | Value |
+|---|---|
+| `AZURE_OPENAI_ENDPOINT` | `https://<resource>.openai.azure.com` |
+| `AZURE_OPENAI_API_KEY` | Key for the Azure OpenAI resource |
+| `AZURE_OPENAI_CHAT_DEPLOYMENT` | Name of the chat model deployment |
+| `AZURE_OPENAI_EMBEDDING_DEPLOYMENT` | Name of the embedding model deployment |
+| `AZURE_OPENAI_REASONING_EFFORT` | Optional. `low` for reasoning models (the GPT-5 family). Leave unset for other models |
+| `AZURE_SEARCH_ENDPOINT` | `https://<service>.search.windows.net` |
+| `AZURE_SEARCH_API_KEY` | A query key. The API only reads the index |
+| `AZURE_SEARCH_INDEX` | Name of the knowledge base index |
+
+### Setting it up on Azure
+
+Sign in with the Azure CLI (`az login`), then run `python scripts/deploy_ai.py`. The script:
+
+- creates an Azure OpenAI resource with a chat deployment and an embedding deployment, choosing the first small chat model the subscription has quota for
+- creates an Azure AI Search service on the free tier
+- creates the search index and loads every article from `knowledge-base/`
+- runs one search and one triage as a test, and stops if either fails
+- sets the environment variables above on the web app
+
+It shows what it will do and waits for "yes" before changing anything. Run it again after adding or changing an article.
 
 ## Pipeline
 

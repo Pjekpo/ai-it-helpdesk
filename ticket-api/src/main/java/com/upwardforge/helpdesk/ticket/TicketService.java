@@ -3,6 +3,7 @@ package com.upwardforge.helpdesk.ticket;
 import java.time.Clock;
 import java.time.Instant;
 import java.time.temporal.ChronoUnit;
+import java.util.List;
 
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
@@ -64,6 +65,15 @@ public class TicketService {
         Instant now = now();
         Ticket ticket = find(id);
         ticket.triage(request.category(), request.priority(), request.suggestedFix(), now);
+        return TicketResponse.from(tickets.save(ticket), now);
+    }
+
+    /** Saves a triage worked out by the AI. See the ai package for how the values are produced. */
+    public TicketResponse applyAiTriage(long id, TicketCategory category, TicketPriority priority,
+                                        String suggestedFix, List<String> kbArticleIds) {
+        Instant now = now();
+        Ticket ticket = find(id);
+        ticket.triageWithAi(category, priority, suggestedFix, kbArticleIds, now);
         return TicketResponse.from(tickets.save(ticket), now);
     }
 

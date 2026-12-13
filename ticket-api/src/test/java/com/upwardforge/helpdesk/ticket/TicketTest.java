@@ -5,6 +5,7 @@ import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
 import java.time.Duration;
 import java.time.Instant;
+import java.util.List;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
@@ -196,5 +197,62 @@ class TicketTest {
 
         assertThat(ticket.isResolutionBreached(after(Duration.ofHours(4)))).isFalse();
         assertThat(ticket.isResolutionBreached(after(Duration.ofHours(4)).plusSeconds(1))).isTrue();
+    }
+
+    @Test
+    void aNewTicketHasNoTriageSource() {
+        Ticket ticket = newTicket(TicketPriority.MEDIUM);
+
+        assertThat(ticket.getTriageSource()).isNull();
+        assertThat(ticket.getKbArticleIds()).isEmpty();
+    }
+
+    @Test
+    void manualTriageIsRecordedAsManual() {
+        Ticket ticket = newTicket(TicketPriority.MEDIUM);
+
+        ticket.triage(TicketCategory.PRINTING, TicketPriority.HIGH, "Restart the print spooler.",
+                after(Duration.ofMinutes(5)));
+
+        assertThat(ticket.getTriageSource()).isEqualTo(TriageSource.MANUAL);
+        assertThat(ticket.getKbArticleIds()).isEmpty();
+    }
+
+    @Test
+    void aiTriageRecordsTheArticlesItUsedAndMovesTheDeadlines() {
+        Ticket ticket = newTicket(TicketPriority.MEDIUM);
+
+        ticket.triageWithAi(TicketCategory.PRINTING, TicketPriority.HIGH, "1. Restart the print spooler.",
+                List.of("printer-offline", "printer-add-network"), after(Duration.ofMinutes(5)));
+
+        assertThat(ticket.getTriageSource()).isEqualTo(TriageSource.AI);
+        assertThat(ticket.getKbArticleIds()).containsExactly("printer-offline", "printer-add-network");
+        assertThat(ticket.getCategory()).isEqualTo(TicketCategory.PRINTING);
+        assertThat(ticket.getSuggestedFix()).isEqualTo("1. Restart the print spooler.");
+        assertThat(ticket.getResponseDueAt()).isEqualTo(after(Duration.ofHours(1)));
+        assertThat(ticket.getUpdatedAt()).isEqualTo(after(Duration.ofMinutes(5)));
+    }
+
+    @Test
+    void aPersonCanOverrideTheAiAndTheArticleListIsCleared() {
+        Ticket ticket = newTicket(TicketPriority.MEDIUM);
+        ticket.triageWithAi(TicketCategory.PRINTING, TicketPriority.HIGH, "1. Restart the print spooler.",
+                List.of("printer-offline"), after(Duration.ofMinutes(5)));
+
+        ticket.triage(TicketCategory.HARDWARE, TicketPriority.LOW, "Replace the toner.", after(Duration.ofMinutes(9)));
+
+        assertThat(ticket.getTriageSource()).isEqualTo(TriageSource.MANUAL);
+        assertThat(ticket.getKbArticleIds()).isEmpty();
+        assertThat(ticket.getCategory()).isEqualTo(TicketCategory.HARDWARE);
+    }
+
+    @Test
+    void aResolvedTicketCannotBeTriagedByTheAi() {
+        Ticket ticket = newTicket(TicketPriority.MEDIUM);
+        ticket.resolve("Fixed.", after(Duration.ofMinutes(10)));
+
+        assertThatThrownBy(() -> ticket.triageWithAi(TicketCategory.PRINTING, TicketPriority.HIGH, "Fix",
+                List.of(), after(Duration.ofMinutes(11))))
+                .isInstanceOf(InvalidTicketStateException.class);
     }
 }
