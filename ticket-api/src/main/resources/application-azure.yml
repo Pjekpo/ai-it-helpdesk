@@ -4,6 +4,10 @@
 #
 # AZURE_SQL_URL example:
 #   jdbc:sqlserver://<server>.database.windows.net:1433;database=<database>;encrypt=true;trustServerCertificate=false;loginTimeout=30;
+server:
+  # App Service tells the app which port to listen on.
+  port: ${PORT:8080}
+
 spring:
   datasource:
     url: ${AZURE_SQL_URL}

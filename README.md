@@ -18,6 +18,7 @@ The project is being built in four steps. This repo currently contains step 1.
 ```
 ticket-api/           Spring Boot ticket API (step 1)
 azure-pipelines.yml   Test, build and deploy pipeline
+scripts/              deploy_azure.py: creates the Azure web app and database
 ```
 
 ## Ticket API
@@ -143,9 +144,15 @@ Flyway creates the `tickets` table on first start.
 2. Open Organization settings > Billing, select "Set up billing" and link your Azure subscription. The free Microsoft-hosted parallel job (1,800 minutes a month for private projects) is then granted automatically. Check it under Organization settings > Pipelines > Parallel jobs.
 3. In Pipelines, create a new pipeline, choose this repo, then choose "Existing Azure Pipelines YAML file" and select `/azure-pipelines.yml`.
 
-To switch on the Deploy stage:
+### Switching on the Deploy stage
 
-1. Create an Azure SQL database and an App Service web app (Linux, Java 21, Java SE).
-2. Add the environment variables from "Configuration for Azure" to the web app.
-3. In the Azure DevOps project, create an Azure Resource Manager service connection named `helpdesk-azure`.
-4. In `azure-pipelines.yml`, set `webAppName` to the web app's name and change the `deploy` parameter's default to `true`.
+1. Sign in with the Azure CLI (`az login`), then run `python scripts/deploy_azure.py`. The script:
+   - reuses a Linux App Service plan and SQL server if the subscription already has them, and creates free-tier ones if not
+   - creates the web app (Java 21) and a `helpdesk` database on the Azure SQL free offer
+   - sets the environment variables from "Configuration for Azure" on the web app, with a generated API key
+   - sets `webAppName` and `deploy: true` in `azure-pipelines.yml`
+
+   It shows what it will do and waits for "yes" before changing anything. It is safe to run again.
+2. In Azure DevOps, create an environment named `helpdesk-production` (Pipelines > Environments, Resource: None).
+3. In Azure DevOps, create an Azure Resource Manager service connection named `helpdesk-azure` (Project settings > Service connections), scoped to the resource group the script prints. If the automatic option fails, choose the manual option and run `python scripts/service_connection.py`, which creates the Azure identity for it.
+4. Commit and push. The pipeline then tests, builds and deploys.

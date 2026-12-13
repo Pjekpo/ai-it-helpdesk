@@ -1,14 +1,14 @@
 # Azure Pipelines: test, build and deploy the ticket API.
 #
 # Test and Build run on every push and pull request to main.
-# Deploy is switched off until the Azure resources exist (see "Pipeline" in README.md).
-# To switch it on for every push to main, change the default of the "deploy" parameter to true.
+# Deploy runs only when the "deploy" parameter below is true.
+# scripts/deploy_azure.py creates the Azure resources and switches it on (see "Pipeline" in README.md).
 
 parameters:
   - name: deploy
     displayName: Deploy to Azure App Service
     type: boolean
-    default: false
+    default: true
 
 trigger:
   branches:
@@ -27,7 +27,7 @@ variables:
   # Name of the Azure Resource Manager service connection (Project settings > Service connections).
   azureServiceConnection: helpdesk-azure
   # Name of the App Service web app the jar is deployed to.
-  webAppName: uf-helpdesk-api
+  webAppName: uf-helpdesk-api-1fe090
 
 stages:
   - stage: Test
