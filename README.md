@@ -8,7 +8,7 @@ The project is being built in four steps. This repo currently contains step 1.
 
 | Step | What | Status |
 |---|---|---|
-| 1 | Ticket API in Java 21 and Spring Boot, JUnit tests, Azure SQL, Azure Pipelines | Built. Deploy stage is switched off until the Azure resources exist |
+| 1 | Ticket API in Java 21 and Spring Boot, JUnit tests, Azure SQL, Azure Pipelines | Built and deployed to Azure App Service with Azure SQL |
 | 2 | AI triage and suggested fixes with Azure OpenAI and a knowledge base in Azure AI Search | Planned |
 | 3 | SharePoint knowledge base, Teams alerts, Power Apps ticket form, Power Automate cloud flow | Planned |
 | 4 | PyTorch ticket-category model, AKS deployment, MCP server | Planned |
