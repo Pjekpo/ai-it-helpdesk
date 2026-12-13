@@ -1,0 +1,18 @@
+# Used when SPRING_PROFILES_ACTIVE=azure. Every value comes from an environment variable
+# (App Service: Settings > Environment variables), so no secret is stored in the repo.
+# The app refuses to start if any of them is missing.
+#
+# AZURE_SQL_URL example:
+#   jdbc:sqlserver://<server>.database.windows.net:1433;database=<database>;encrypt=true;trustServerCertificate=false;loginTimeout=30;
+spring:
+  datasource:
+    url: ${AZURE_SQL_URL}
+    username: ${AZURE_SQL_USERNAME}
+    password: ${AZURE_SQL_PASSWORD}
+  jpa:
+    hibernate:
+      # Flyway owns the schema on Azure SQL. The entity-to-table check runs in the test suite.
+      ddl-auto: none
+
+helpdesk:
+  api-key: ${HELPDESK_API_KEY}

@@ -1,0 +1,4 @@
+# Keep line endings consistent between Windows and the Linux build agents.
+* text=auto
+mvnw text eol=lf
+*.cmd text eol=crlf

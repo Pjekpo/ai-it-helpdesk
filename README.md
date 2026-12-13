@@ -1,0 +1,151 @@
+# AI IT Helpdesk
+
+An Upward Forge project: an IT helpdesk for a small business. Staff raise IT tickets, AI sorts each ticket and suggests a fix from a knowledge base, and an IT admin works the ticket through to resolution.
+
+## Status
+
+The project is being built in four steps. This repo currently contains step 1.
+
+| Step | What | Status |
+|---|---|---|
+| 1 | Ticket API in Java 21 and Spring Boot, JUnit tests, Azure SQL, Azure Pipelines | Built. Deploy stage is switched off until the Azure resources exist |
+| 2 | AI triage and suggested fixes with Azure OpenAI and a knowledge base in Azure AI Search | Planned |
+| 3 | SharePoint knowledge base, Teams alerts, Power Apps ticket form, Power Automate cloud flow | Planned |
+| 4 | PyTorch ticket-category model, AKS deployment, MCP server | Planned |
+
+## Repo layout
+
+```
+ticket-api/           Spring Boot ticket API (step 1)
+azure-pipelines.yml   Test, build and deploy pipeline
+```
+
+## Ticket API
+
+### Stack
+
+Java 21, Spring Boot 4.2, Spring Data JPA, Flyway, Azure SQL, JUnit 6 (Jupiter), Mockito, AssertJ, MockMvc, JaCoCo, OpenAPI (springdoc), Azure Pipelines.
+
+### Run it locally
+
+You need JDK 21. Maven is downloaded by the wrapper script.
+
+```
+cd ticket-api
+./mvnw spring-boot:run
+```
+
+On Windows use `.\mvnw.cmd spring-boot:run`.
+
+- Swagger UI: http://localhost:8080/swagger-ui.html
+- OpenAPI file: http://localhost:8080/v3/api-docs
+- Health check: http://localhost:8080/actuator/health
+
+Local runs use an in-memory H2 database in SQL Server compatibility mode, so the same Flyway migration runs locally and on Azure SQL. Data is lost when the app stops.
+
+To raise a ticket, open Swagger UI, choose `POST /api/tickets`, select "Try it out" and send:
+
+```json
+{
+  "title": "Cannot sign in to Outlook",
+  "description": "Outlook keeps asking for my password.",
+  "requesterName": "Amara Lewis",
+  "requesterEmail": "amara@example.com"
+}
+```
+
+### Run the tests
+
+```
+cd ticket-api
+./mvnw verify
+```
+
+The coverage report is written to `ticket-api/target/site/jacoco/index.html`.
+
+| Test class | Kind of test | What it checks |
+|---|---|---|
+| `TicketTest` | Unit, parameterised | Ticket rules: deadlines, triage, assignment, escalation, resolution, missed deadlines |
+| `TicketServiceTest` | Unit with Mockito and a fixed clock | The service loads, changes and saves tickets correctly |
+| `TicketControllerTest` | Web layer (`@WebMvcTest`, MockMvc) | Routing, JSON, validation and error responses |
+| `TicketRepositoryTest` | Database (`@DataJpaTest`) | The Flyway schema matches the entity, and search filters work |
+| `ApiKeyInterceptorTest` | Unit | The API key check |
+| `TicketApiIntegrationTest` | Full application (`@SpringBootTest`) | One ticket through its whole life over HTTP |
+| `ApiKeyIntegrationTest` | Full application on a real port | Calls without the key are rejected, including URLs written to dodge the check (encoded characters, extra slashes, `..`) |
+
+### Endpoints
+
+| Method | Path | What it does |
+|---|---|---|
+| POST | `/api/tickets` | Raise a ticket. Priority is optional and defaults to MEDIUM |
+| GET | `/api/tickets` | Search tickets, newest first. Optional filters: `status`, `priority`, `category`, `q` (text in title or description), `page`, `size` |
+| GET | `/api/tickets/{id}` | Get one ticket |
+| PUT | `/api/tickets/{id}/triage` | Set the category, priority and suggested fix |
+| POST | `/api/tickets/{id}/assign` | Assign the ticket and mark it in progress |
+| POST | `/api/tickets/{id}/escalate` | Move the ticket up one escalation level |
+| POST | `/api/tickets/{id}/resolve` | Resolve the ticket with a note saying what fixed it |
+| GET | `/api/sla-targets` | Response and resolution targets for each priority |
+
+Errors are returned as problem JSON (RFC 9457) with `title`, `status` and `detail`. Validation errors add an `errors` object naming each invalid field.
+
+### Response targets
+
+Targets are measured in clock hours from the moment the ticket is raised. Every ticket response includes `responseBreached` and `resolutionBreached`.
+
+| Priority | First response within | Resolved within |
+|---|---|---|
+| URGENT | 15 minutes | 4 hours |
+| HIGH | 1 hour | 8 hours |
+| MEDIUM | 4 hours | 24 hours |
+| LOW | 8 hours | 72 hours |
+
+### Escalation levels
+
+Every ticket starts at L1 and can be escalated one level at a time.
+
+| Level | Who handles it |
+|---|---|
+| L1 | Service desk: first-line fixes from the knowledge base |
+| L2 | IT admin: changes that need the Microsoft 365 admin centre |
+| L3 | Vendor or specialist support |
+
+### Ticket rules
+
+- A new ticket is OPEN, at L1, with no category until it is triaged.
+- Triage sets the category, priority and suggested fix. Changing the priority moves both deadlines.
+- Assigning a ticket marks it IN_PROGRESS. The first assignment counts as the first response.
+- Resolving a ticket marks it RESOLVED. A resolved ticket cannot be changed, and trying to returns 409.
+
+### Configuration for Azure
+
+Set `SPRING_PROFILES_ACTIVE=azure` and these environment variables. The app refuses to start if any is missing.
+
+| Variable | Value |
+|---|---|
+| `AZURE_SQL_URL` | `jdbc:sqlserver://<server>.database.windows.net:1433;database=<database>;encrypt=true;trustServerCertificate=false;loginTimeout=30;` |
+| `AZURE_SQL_USERNAME` | SQL login for the database |
+| `AZURE_SQL_PASSWORD` | Password for that login |
+| `HELPDESK_API_KEY` | A long random string. Every `/api/**` call must send it in the `X-API-Key` header |
+
+Flyway creates the `tickets` table on first start.
+
+## Pipeline
+
+`azure-pipelines.yml` has three stages:
+
+1. **Test**: runs `mvn verify`, then publishes the JUnit results and the coverage report.
+2. **Build**: packages `ticket-api.jar` and publishes it as a pipeline artifact.
+3. **Deploy**: deploys the jar to Azure App Service (Linux, Java 21). Runs for `main` only.
+
+### One-time setup
+
+1. Create an Azure DevOps organisation and project.
+2. Request the free parallel job grant at https://aka.ms/azpipelines-parallelism-request. A new organisation cannot run Microsoft-hosted agents until Microsoft approves it.
+3. In Pipelines, create a new pipeline, choose this repo, then choose "Existing Azure Pipelines YAML file" and select `/azure-pipelines.yml`.
+
+To switch on the Deploy stage:
+
+1. Create an Azure SQL database and an App Service web app (Linux, Java 21, Java SE).
+2. Add the environment variables from "Configuration for Azure" to the web app.
+3. In the Azure DevOps project, create an Azure Resource Manager service connection named `helpdesk-azure`.
+4. In `azure-pipelines.yml`, set `webAppName` to the web app's name and change the `deploy` parameter's default to `true`.

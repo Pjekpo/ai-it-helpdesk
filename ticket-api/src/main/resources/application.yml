@@ -1,0 +1,24 @@
+# Default settings: local runs and tests.
+# The database is H2 in memory, running in SQL Server compatibility mode,
+# so the same Flyway migration runs here and on Azure SQL. Data is lost when the app stops.
+spring:
+  application:
+    name: ticket-api
+  datasource:
+    url: jdbc:h2:mem:helpdesk;MODE=MSSQLServer;DATABASE_TO_LOWER=TRUE;CASE_INSENSITIVE_IDENTIFIERS=TRUE;DB_CLOSE_DELAY=-1
+    username: sa
+    password: ""
+  jpa:
+    open-in-view: false
+    hibernate:
+      # Flyway creates the tables. Hibernate only checks that the entities match them.
+      ddl-auto: validate
+    properties:
+      hibernate:
+        # Store every timestamp in UTC, in a plain timestamp column (DATETIME2 on SQL Server).
+        jdbc.time_zone: UTC
+        type.preferred_instant_jdbc_type: TIMESTAMP
+
+helpdesk:
+  # Blank switches the API key check off. The azure profile sets a real key.
+  api-key: ""

@@ -1,0 +1,99 @@
+# Azure Pipelines: test, build and deploy the ticket API.
+#
+# Test and Build run on every push and pull request to main.
+# Deploy is switched off until the Azure resources exist (see "Pipeline" in README.md).
+# To switch it on for every push to main, change the default of the "deploy" parameter to true.
+
+parameters:
+  - name: deploy
+    displayName: Deploy to Azure App Service
+    type: boolean
+    default: false
+
+trigger:
+  branches:
+    include:
+      - main
+
+pr:
+  branches:
+    include:
+      - main
+
+pool:
+  vmImage: ubuntu-latest
+
+variables:
+  # Name of the Azure Resource Manager service connection (Project settings > Service connections).
+  azureServiceConnection: helpdesk-azure
+  # Name of the App Service web app the jar is deployed to.
+  webAppName: uf-helpdesk-api
+
+stages:
+  - stage: Test
+    displayName: Test
+    jobs:
+      - job: tests
+        displayName: Run JUnit tests
+        steps:
+          - task: Maven@4
+            displayName: mvn verify
+            inputs:
+              mavenPomFile: ticket-api/pom.xml
+              goals: verify
+              options: --batch-mode --no-transfer-progress
+              javaHomeOption: JDKVersion
+              jdkVersionOption: '1.21'
+              publishJUnitResults: true
+              testResultsFiles: '**/surefire-reports/TEST-*.xml'
+
+          - task: PublishCodeCoverageResults@2
+            displayName: Publish coverage report
+            inputs:
+              summaryFileLocation: $(System.DefaultWorkingDirectory)/ticket-api/target/site/jacoco/jacoco.xml
+
+  - stage: Build
+    displayName: Build
+    dependsOn: Test
+    jobs:
+      - job: package
+        displayName: Package the jar
+        steps:
+          - task: Maven@4
+            displayName: mvn package
+            inputs:
+              mavenPomFile: ticket-api/pom.xml
+              goals: package
+              # The Test stage has already run the tests.
+              options: --batch-mode --no-transfer-progress -DskipTests
+              javaHomeOption: JDKVersion
+              jdkVersionOption: '1.21'
+              publishJUnitResults: false
+
+          - publish: $(System.DefaultWorkingDirectory)/ticket-api/target/ticket-api.jar
+            artifact: ticket-api
+            displayName: Publish the jar
+
+  - ${{ if eq(parameters.deploy, true) }}:
+      - stage: Deploy
+        displayName: Deploy
+        dependsOn: Build
+        # Only main is deployed, never a pull request build.
+        condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/main'))
+        jobs:
+          - deployment: deploy
+            displayName: Deploy to Azure App Service
+            environment: helpdesk-production
+            strategy:
+              runOnce:
+                deploy:
+                  steps:
+                    # A deployment job downloads the pipeline artifacts to $(Pipeline.Workspace) first.
+                    - task: AzureWebApp@1
+                      displayName: Deploy ticket-api.jar
+                      inputs:
+                        azureSubscription: $(azureServiceConnection)
+                        appType: webAppLinux
+                        appName: $(webAppName)
+                        package: $(Pipeline.Workspace)/ticket-api/ticket-api.jar
+                        runtimeStack: 'JAVA|21-java21'
