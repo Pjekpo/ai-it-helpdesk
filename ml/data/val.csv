@@ -1,0 +1,881 @@
+title,description,category
+laptop will not turn on,"the laptop does not power on at all, the charger light is off.",HARDWARE
+Camera black in Teams,"Hi team, My camera shows a balck picture whenever I join a video call. It happened after the weekend. Can someone take a look?",SOFTWARE
+Cannot open network folder,"Hi team, I cannot raech the team files on the network drive from home. Can someone take a look?",NETWORK_VPN
+My account is sending spam,"Good morning, Colleagues say they are getting odd emails from my address that I did not write. I have tried restarting. Can someone take a look?",EMAIL
+print job stuck,"hi team, i press print and nothing happens, the queue just fills up. i am working from home.",PRINTING
+Disk space low,"Hello IT, The mcahine hangs every few minutes and I cannot get any work done. Nothing has changed on my side. Can someone take a look?",HARDWARE
+Inbox storage warning,"Hello IT, A warning appeared that my email storage is almost used up. I am working from home. No rush.",EMAIL
+building access card,"hi team, my door pass stopped working at the front entrance of the building. i am in the office today. thanks.",OTHER
+outlook disconnected,"hello, outlook shows disconnected at the bottom while webmail works fine. it was fine yesterday. thank you.",EMAIL
+Send as shared mailbox,"Good morning, I need to be able to send from the team shared address and the option is missing. I am working from home. It is quite urgent.",EMAIL
+my account is sending spam,"hello, colleagues say they are getting odd emails from my address that i did not write. nothing has changed on my side.",EMAIL
+Inbox storage warning,"A warning appeared that my email storage is almost used up. It was fine yesterday. Many thanks, Sam.",EMAIL
+VPN error from home,Remote access to the office will not start and the client just spins. I have tried restarting. No rush.,NETWORK_VPN
+Left my laptop on the train,I left my bag with my laptop on the train and cannot find it. I am working from home.,HARDWARE
+Request a new program,"Hi team, Can you add a licence for the dseign application to my machine? I am in the office today. Can someone take a look?",SOFTWARE
+Request a new program,Can you add a licence for the design application to my machine? No rush.,SOFTWARE
+inbox storage warning,"hello it, a warning appeared that my email storage is almost used up. i have tried restarting. thanks.",EMAIL
+Request a new program,"Good morning, Can you add a licence for the design application to my machine? Can someone take a look?",SOFTWARE
+Send as shared mailbox,"Hi, I need to be able to send from the team shared address and the option is missing. I have tried restarting.",EMAIL
+building access card,"good morning, my door pass stopped working at the front etnrance of the building. nothing has changed on my side.",OTHER
+my login has been blocked,"hi, sign-in refuses me with a message that the account is disabled until someone unlocks it. i am in the office today. thanks.",ACCOUNT_ACCESS
+VPN error from home,"Good morning, Remote access to the office will not start and the client just spins. I am in the office today. Thanks.",NETWORK_VPN
+VPN error from home,"Hi, Remote access to the offcie will not start and the client just spins. It was fine yesterday. Please can you help.",NETWORK_VPN
+Request a new progarm,"Good morning, Can you add a licence for the design application to my machine? It happened after the weekend. Please can you help.",SOFTWARE
+Undelivreable message,"Hi team, Outlook shows working offline and nothing I write gets sent.",EMAIL
+need a password rseet,"hi team, typing my psasword gives the wrong password error every time, please reset it. this started this morning.",ACCOUNT_ACCESS
+Files not updating,"Good morning, The sync icon has been going round for hours with processing changes. I am working from home.",SOFTWARE
+files not updating,"hello it, the sync icon has been going round for hours with processing changes. nothing has changed on my side. it is quite urgent.",SOFTWARE
+My account is sending spam,"Good morning, Colleagues say they are getting odd emails from my address that I did not write. No rush.",EMAIL
+VPN error from home,"Hello IT, Remote access to the office will not start and the client just spins. I have tried restarting. No rush.",NETWORK_VPN
+Outlook disconnected,Outlook shows disconnected at the bottom while webmail works fine. It was fine yesterday.,EMAIL
+Files not updating,"The sync icon has been going ruond for hours with processing changes. I have tried restarting. Many thanks, Sam.",SOFTWARE
+My login has been blocked,Sign-in refuses me with a message that the account is disabled until someone unlocks it. I am working from home. No rush.,ACCOUNT_ACCESS
+Building access card,"Good morning, My door pass stopped working at the front entrance of the building. Please can you help.",OTHER
+Camera black in Teams,"Good morning, My camera shows a blcak picture whenever I join a video call. It was fine yesterday. Please can you help.",SOFTWARE
+Request a new program,"Hi team, Can you add a licence for the design application to my machine? Can someone take a look?",SOFTWARE
+Printer not in my list,Please help me connect to the new printer and install the driver. This started this morning. It is quite urgent.,PRINTING
+disk space low,"good morning, the machine hangs every few minutes and i cannot get any work done. it happened after the weekend. please can you help.",HARDWARE
+Cannot approve sign-in prompt,"Hi, My old handset is gone and the multi-factor request goes nowhere, so I cannot get past the login. This started this morning. Can someone take a look?",ACCOUNT_ACCESS
+Cannot approve sign-in prompt,"My old handset is gone and the multi-factor request goes nowhere, so I cannot get past the login. I have tried restarting.",ACCOUNT_ACCESS
+My account is sending spam,"Colleagues say they are getting odd emails from my address that I did not write. Many thanks, Sam.",EMAIL
+Disk space low,The machine hangs every few minutes and I cannot get any work done. This statred this morning.,HARDWARE
+Need a password reset,"Typing my password gives the wrong password error every time, please reset it. It was fine yesterday.",ACCOUNT_ACCESS
+My account is sending spam,Colleagues say they are getting odd emails from my address that I did not write. Please can you help.,EMAIL
+Print job stuck,"Hello IT, I press print and nothing happens, the queue just fills up. I am working from home. Many thanks, Sam.",PRINTING
+Left my laptop on the train,"Hi team, I left my bag with my laptop on the train and cannot find it. Thank you.",HARDWARE
+Request a new program,"Hi, Can you add a licence for the design application to my machine?",SOFTWARE
+Cannot approve sign-in prompt,"Hi team, My old hnadset is gone and the multi-factor request goes nowhere, so I cannot get past the login. Nothing has changed on my side.",ACCOUNT_ACCESS
+Printer not in my list,Please help me connect to the new printer and install the driver. Thanks.,PRINTING
+Request a new progarm,"Hello, Can you add a licence for the design application to my machine? No rsuh.",SOFTWARE
+Files not updating,"Good morning, The sync icon has been going round for hours with processing changes. I am in the office today. No rush.",SOFTWARE
+Left my laptop on the train,"Hi team, I left my bag with my laptop on the train and cannot find it. It was fine yesterday. Please can you help.",HARDWARE
+Print job stuck,"I press print and nothing happens, the queue just fills up. It happened after the weekend. It is quite urgent.",PRINTING
+Outlook disconnected,"Hi team, Outlook shows disconnected at the bottom while webmail works fine. It happened after the weekend. No rush.",EMAIL
+left my laptop on the train,"hello it, i left my bag with my laptop on the train and cannot find it. can someone take a look?",HARDWARE
+Request a new program,Can you add a licence for the design application to my machine? I have tried restarting. Thank you.,SOFTWARE
+Network is down,"Hello IT, The whole office seems to be offline and nobody can get online. No rush.",NETWORK_VPN
+Laptop will not turn on,"The laptop does not power on at all, the charger light is off. It happened after the weekend.",HARDWARE
+building access card,"hi, my door pass stopped working at the front entrance of the building. can someone take a look?",OTHER
+VPN error from home,"Hello, Remote access to the office will not start and the client just spins. It was fine yesterday. Please can you help.",NETWORK_VPN
+Request a new program,Can you add a licence for the design application to my machine? I am in the office today. Thanks.,SOFTWARE
+Cannot open network folder,"Hi, I cannot reach the team files on the network drive from home. This started this morning. No ruhs.",NETWORK_VPN
+change my job title,"hello, please update my job title on the staff direcotry and my signature. nothing has changed on my side. thanks.",OTHER
+inbox storage warning,a warning appeared that my email storage is almost used up. it happened afetr the weekend. it is quite urgent.,EMAIL
+Outlook disconnected,"Hello IT, Outlook shows disconnected at the bottom while webmail works fine. Many thanks, Sam.",EMAIL
+Building access card,"Hi team, My door pass stopped working at the front entrance of the building. This started this morning.",OTHER
+Print job stuck,"I press print and nothing happens, the queue just fills up.",PRINTING
+Outlook disconnected,"Hello IT, Outlook shows disconnected at the bottom while webamil works fine. Nothing has changed on my side.",EMAIL
+Outlook disconnected,"Good morning, Outlook shows disconnected at the bottom while webmail works fine. Many thansk, Sam.",EMAIL
+Left my laptop on the train,I left my bag with my laptop on the train and cannot find it. This started this morning. No rush.,HARDWARE
+Request a new program,"Can you add a licence for the design application to my machine? Nothing has changed on my side. Many thanks, Sam.",SOFTWARE
+request a new program,"hello it, can you add a licence for the design application to my machine? i am in the office today. thank you.",SOFTWARE
+Printer not in my list,"Good morning, Please help me connect to the new printer and install the driver. It hpapened after the weekend. Many thanks, Sam.",PRINTING
+Cannot approve sign-in prompt,"Hi, My old handset is gone and the multi-factor request goes nowhere, so I cannot get past the login. I am in the office today.",ACCOUNT_ACCESS
+Pirnter not in my list,Please help me connect to the new printer and install the driver. I have tried restarting. Thanks.,PRINTING
+my account is sending spam,"good morning, colleagues say they are getting odd emails from my address that i did not write. thank you.",EMAIL
+network is down,"good morning, the whole office seems to be offline and nobody can get online. i am in the office today. many thanks, sam.",NETWORK_VPN
+Files not updating,"The sync icon has been going round for hours with processing changes. I am working from home. Many thanks, Sam.",SOFTWARE
+send as shared mailbox,i need to be able to send from the team shared address and the option is missing. i have tried restarting.,EMAIL
+laptop will not turn on,"good morning, the laptop does not power on at all, the charger lihgt is off. please can you help.",HARDWARE
+camera black in teams,"hello it, my camera shows a black picture whenever i join a video call. it happneed after the weekend. no rush.",SOFTWARE
+not sure who to ask,"hi, hello, is anyone there? i have a quick question about the office. i have tried restarting. please can you hlep.",OTHER
+camera black in teams,"hello it, my camera shows a black picture whenever i join a video call. i am in the office today. no rush.",SOFTWARE
+My login has been blocked,Sign-in refuses me with a message that the account is disabled until someone unlocks it. No rush.,ACCOUNT_ACCESS
+Need a password reset,"Good morning, Typing my password gives the wrong password error every time, please reset it. It was fine yesterday. It is quite urgent.",ACCOUNT_ACCESS
+Left my laptop on the train,I left my bag with my laptop on the train and cannot find it.,HARDWARE
+My login has been blocked,Sign-in refuses me with a message that the account is disabled until someone unlocks it. Nothing has changed on my side.,ACCOUNT_ACCESS
+Not sure who to ask,"Good mornign, Hello, is anyone there? I have a quick question about the office. Thanks.",OTHER
+cannot open network folder,"hello it, i cannot reach the team files on the network drive from home. i have tried restarting.",NETWORK_VPN
+change my job title,"hello it, please update my job ttile on the satff directory and my signature. can someone take a look?",OTHER
+cannot open network folder,"hi, i cannot reach the team files on the network drive from home. i am in the office today.",NETWORK_VPN
+Print job stuck,"Good morning, I press print and nothing happens, the queue just fills up. Nothing has changed on my side. No rush.",PRINTING
+Laptop will not turn on,"Hello, The laptop does not power on at all, the charger light is off. It was fine yesterday. Thanks.",HARDWARE
+Left my laptop on the train,"Hi team, I left my bag with my laptop on the train and cannot find it. Thank you.",HARDWARE
+Send as shared mailbox,"Hello, I need to be able to send from the team shared address and the option is msising. Nothing has changed on my sdie. It is quite urgent.",EMAIL
+Files not updating,"Hi, The sync icon has been going round for hours with processing changes.",SOFTWARE
+inbox storage warning,"hello, a warning appeared that my email storage is almost used up. many thanks, sam.",EMAIL
+Disk space low,"Hello, The machine hangs every few minutes and I cannot get any work done. It was fine yesterday. Can someone take a look?",HARDWARE
+network is down,"the whole office seems to be offline and nobody can get online. this started this morning. many thanks, sam.",NETWORK_VPN
+Files not updating,"Good morning, The sync icon has been going ronud for hours with processing changes. Thanks.",SOFTWARE
+disk space low,the machine hangs every few minutes and i cannot get any work done. it was fine yesterday. thank you.,HARDWARE
+laptop will not turn on,"good morning, the laptop does not power on at all, the charger light is off. it is quite urgent.",HARDWARE
+Building access card,"Hi, My door pass stopped working at the front entrance of the building. I am working from home. Thanks.",OTHER
+need a password reset,"typing my password gives the wrong password error every time, please reset it. can someone take a look?",ACCOUNT_ACCESS
+left my laptop on the train,"good morning, i left my bag with my laptop on the train and cannot find it. i have tried restarting. please can you help.",HARDWARE
+send as shared malibox,"hi, i need to be able to send from the team shared address and the option is missing. i am in the office today.",EMAIL
+My login has been bolcked,Sign-in refuses me with a message that the account is disabled until someone unlocks it. I am working from home. Thank you.,ACCOUNT_ACCESS
+undeliverable message,outlook shows working offline and nothing i write gets sent. it happened after the weekend. it is quite urgnet.,EMAIL
+Left my laptop on the train,"Good morning, I left my bag with my laptop on the train and cannot find it.",HARDWARE
+VPN error from home,Remote access to the office will not start and the client just spins. Thank you.,NETWORK_VPN
+Cannot open network folder,"Hi team, I cannot reach the team files on the network drive from home. It happened after the weekend. Thanks.",NETWORK_VPN
+Change my job title,Please update my job title on the staff directory and my signature. This started this morning. Thank you.,OTHER
+Not sure who to ask,"Hi, Hello, is anyone there? I have a qiuck question abuot the office. Many thanks, Sam.",OTHER
+Network is down,"Hello IT, The whole office seems to be offline and nobody can get online. I have tried restarting.",NETWORK_VPN
+Cannot approve sign-in prompt,"My old handset is gone and the multi-factor request goes nowhere, so I cannot get past the login. Thank you.",ACCOUNT_ACCESS
+Network is down,The whole office seems to be offline and nobody can get online.,NETWORK_VPN
+my account is sending spam,colleagues say they are getting odd emails from my address that i did not write. nothing has changed on my side. can someone take a look?,EMAIL
+disk space low,"hello it, the machine hangs every few minutes and i cannot get any work done. it was fine yesterday.",HARDWARE
+Not sure who to ask,"Good morning, Hello, is anyone there? I have a quick question about the office. I am working from home. Can someone take a look?",OTHER
+My login has been blocked,Sign-in refuses me with a message that the account is disabled until someone unlocks it. It was fine yesterday.,ACCOUNT_ACCESS
+Disk space low,"Hi, The machine hnags every few minutes and I canont get any work done. I am working from home. It is quite urgent.",HARDWARE
+Need a passwrod reset,"Typing my password gives the wrong password error every time, please reset it. It was fine yesterday. Can someone take a look?",ACCOUNT_ACCESS
+My account is sending spam,"Hi, Colleagues say they are getting odd emails from my adrdess that I did not write. Thank you.",EMAIL
+Left my laptop on the train,I left my bag with my laptop on the train and cannot find it. It happened after the weekend. Please can you help.,HARDWARE
+outlook disconnected,"good morning, outlook shows disconnected at the bottom while webmail works fine. this staretd this morning.",EMAIL
+Inbox storage warning,"Good morning, A warning appeared that my email storage is almost used up. Many thanks, Sam.",EMAIL
+My account is sending spam,"Hi team, Collegaues say they are getting odd emails from my address that I did not write. I am working from home. It is quite urgent.",EMAIL
+VPN error from home,"Hello IT, Remote access to the office will not start and the client just spins. I have tried restarting.",NETWORK_VPN
+Not sure who to ask,"Hi, Hello, is anyone there? I have a quick question about the office. It was fine yesterday.",OTHER
+Left my laptop on the train,"Hi, I left my bag with my laptop on the train and cannot find it. Please can you help.",HARDWARE
+Cannot approve sign-in prompt,"My old handset is gone and the multi-factor request goes nowhere, so I cannot get past the login. Thanks.",ACCOUNT_ACCESS
+My login has been blocked,"Hi team, Sign-in refuses me with a message that the account is disabled until someone unlocks it. I am working from home. It is quite urgent.",ACCOUNT_ACCESS
+Camera black in Teams,My camera shwos a black picture whenever I join a video call. No rush.,SOFTWARE
+Cannot approve sign-in prompt,"Good morning, My old handset is gone and the multi-factor request goes nowhere, so I cannot get past the login. It happened after the weekend.",ACCOUNT_ACCESS
+Cannot open network folder,I cannot reach the team flies on the network drive from hmoe. Nothing has cahnged on my side. It is quite urgent.,NETWORK_VPN
+VPN error from home,"Hi team, Remote access to the office will not start and the client just spins. It happened after the weekend.",NETWORK_VPN
+Change my job title,"Hello IT, Please update my job title on the staff directory and my signature. Thanks.",OTHER
+not sure who to ask,"hello, is anyone there? i have a quick question about the office. this started this morning. many thanks, sam.",OTHER
+my login has been blocked,"hello it, sign-in refsues me with a message that the account is disabled until someone unlocks it. i have tried restarting. it is quite urgent.",ACCOUNT_ACCESS
+Undeliverable message,"Hello, Outlook shows working offline and nothing I write gets sent. This started this mornnig. Please can you help.",EMAIL
+undeliverable message,"hlelo it, outlook shows working offline and nothing i write gets sent. thanks.",EMAIL
+Left my laptop on the train,"Hi team, I left my bag with my laptop on the train and cannot find it. No rush.",HARDWARE
+Disk space low,"Hi team, The machine hangs every few minutes and I cannot get any work done. I am in the office today. No rush.",HARDWARE
+vpn error from home,"hello it, remote access to the office will not start and the client just spins. this started this morning.",NETWORK_VPN
+Network is down,"Good morning, The whole office seems to be offline and nobody can get online. I have tried restarting. No rush.",NETWORK_VPN
+Building access card,"Hello, My door pass stopped working at the front entrance of the building. I am in the office today. Thanks.",OTHER
+Disk space low,"Hello, The machine hangs every few minutes and I cannot get any work done. This started this mroning. No rush.",HARDWARE
+outlook disconnected,"good morning, outlook shows disconnected at the bottom while webmail works fine. i have tried restarting. many thanks, sam.",EMAIL
+vpn error from home,"hi team, remote access to the office will not start and the client just spins. i am working from home. thanks.",NETWORK_VPN
+Not sure who to ask,"Hello, is anyone there? I have a quick question about the office. I am in the office today. No rush.",OTHER
+need a password reset,"hi team, typing my password gives the wrong password error every time, please reset it. this started this morning. many thanks, sam.",ACCOUNT_ACCESS
+My login has been blocked,"Hlelo IT, Sign-in refuses me with a message that the account is disabled until someone unlocks it. Please can you help.",ACCOUNT_ACCESS
+printer not in my list,please help me connect to the new printer and install the driver. can someone take a look?,PRINTING
+Left my laptop on the train,"Good morning, I left my bag with my laptop on the train and cannot find it. I have tried restarting. Many thanks, Sam.",HARDWARE
+Need a password reset,"Good morning, Typing my password gvies the wrong password error every tmie, please reset it. I am working from home. Many thanks, Sam.",ACCOUNT_ACCESS
+Print job stcuk,"Hi team, I press print and nothing happens, the qeuue just fills up. I am in the office today. It is quite urgent.",PRINTING
+prinetr not in my list,"hi team, please help me connect to the new printer and install the driver. nothing has changed on my side. no rush.",PRINTING
+Print job stuck,"Hello, I press print and nothing happens, the queue just fills up. Many thanks, Sam.",PRINTING
+Change my job title,Pelase update my job title on the staff directory and my signature. No rush.,OTHER
+Network is down,The whole office seems to be offline and nobody can get online. It is quite urgent.,NETWORK_VPN
+vpn error from home,"good morning, remote access to the office will not start and the client just spins. i am working from home. it is quite urgent.",NETWORK_VPN
+Camera balck in Teams,"Hello IT, My camera shows a black picture whenever I join a video call.",SOFTWARE
+Outlook disconnected,"Hi, Outlook shows disconnected at the bottom while webmail works fine. I have tried restarting. Please can you help.",EMAIL
+Laptop will not turn on,"The laptop does not pwoer on at all, the charger light is off. Nothing has changed on my side. Many thanks, Sam.",HARDWARE
+Inbox storage warning,A warning appeared that my email storage is amlost used up. I am in the office today.,EMAIL
+cannot apporve sign-in prompt,"good morning, my old handset is gone and the multi-factor request goes nowhere, so i cannot get past the login. this started this morning. can someone take a look?",ACCOUNT_ACCESS
+Need a password reset,"Good morning, Typing my password gievs the wrong password error every time, please reset it. No rush.",ACCOUNT_ACCESS
+Request a new program,"Hello IT, Can you add a licecne for the design application to my machine? It is quite urgent.",SOFTWARE
+Request a new program,"Hello IT, Can you add a licence for the design application to my machine? It happened after the weekend. It is quite urgent.",SOFTWARE
+Undeliverable message,Outlook shows working offline and nothing I write gets sent. I am working from home. Can someone take a look?,EMAIL
+Need a password reset,"Hello, Typing my password gives the wrong password error every time, please reest it. I am working from home. Many thanks, Sam.",ACCOUNT_ACCESS
+Building access card,"Hi team, My door pass stopped wokring at the front entrance of the building. Can someone take a look?",OTHER
+Printer not in my list,"Please help me connect to the new printer and install the driver. I am working from home. Many thanks, Sam.",PRINTING
+Request a new program,"Hello, Can you add a licence for the design application to my machine? I am working from home. No rush.",SOFTWARE
+Cannot approve sign-in prompt,"Hi team, My old handset is gone and the multi-factor request goes nowhere, so I cnanot get past the login.",ACCOUNT_ACCESS
+left my laptop on the train,"hi team, i left my bag with my laptop on the train and cannot find it. this started this morning.",HARDWARE
+not sure who to ask,"hello, hello, is anyone there? i have a quick question about the office. many thanks, sam.",OTHER
+Laptop will not turn on,"The laptop does not power on at all, the charger light is off. It happened after the weekend. Please can you help.",HARDWARE
+Camera balck in Teams,My camera shows a black picture whenever I join a video call. I am in the office today.,SOFTWARE
+Disk space low,"Hello IT, The machine hangs every few minutes and I cannot get any work done. I am in the office today. Can someone take a look?",HARDWARE
+Laptop will not turn on,"The laptop does not power on at all, the charger light is off. It happened after the weekend. Many thanks, Sam.",HARDWARE
+My account is sending spam,"Hello IT, Colleagues say they are getting odd emials from my address that I did not write. I am in the office today. Thanks.",EMAIL
+building access card,"hi, my door pass stopped working at the front entrance of the building. i have tried restarting.",OTHER
+Cannot open network folder,"Hi team, I cannot reach the team files on the network drive from home. I have tried restarting. No rush.",NETWORK_VPN
+Change my job title,"Hello IT, Please update my job title on the staff directory and my signature. It was fine yesterday. Many thanks, Sam.",OTHER
+my login has been blocked,"hello it, sign-in refuses me with a message that the account is disabled until someone unlocks it. no rush.",ACCOUNT_ACCESS
+Left my laptop on the train,I left my bag with my lapotp on the train and cannot find it. I have tried restarting. It is quite urgent.,HARDWARE
+Prniter not in my list,"Hello IT, Please help me connect to the new printer and install the driver. Please can you help.",PRINTING
+Send as shared mailbox,I need to be able to send from the team shared address and the option is missing. I am in the office today. It is quite urgent.,EMAIL
+Files not updating,The sync icon has been going ronud for hours with processing changes. It happened after the weekend.,SOFTWARE
+Building access card,My door pass stopped working at the front entrance of the building. It was fine yesterday.,OTHER
+Request a new program,Can you add a licence for the desgin application to my machine? This started this morning.,SOFTWARE
+Camera black in Teams,My camera shows a black picture whenever I join a video call. I am in the office today.,SOFTWARE
+Files not updating,The sync icon has been gonig round for hours with processing changes. It happened after the weekend.,SOFTWARE
+need a password reset,"typing my password gives the wrong password error every time, please reset it. i am working from home. no rush.",ACCOUNT_ACCESS
+Network is down,"Helol, The whole office seems to be offline and nobody can get online. Thank you.",NETWORK_VPN
+Printer not in my list,"Hello, Please help me connect to the new printer and install the driver. Can someone take a loko?",PRINTING
+Laptop will not turn on,"Hi team, The lpatop does not power on at all, the charger light is off. I am in the office today. Thank you.",HARDWARE
+Print job stcuk,"I press prnit and nothing happens, the queue just fills up. It was fine yesterday.",PRINTING
+Print job stuck,"Hi team, I press print and nothnig happens, the queue just fills up. It happened after the weekend.",PRINTING
+Building access card,My door pass stopped working at the front entrance of the building. I am working from home.,OTHER
+Need a password reset,"Hello, Typing my password gives the wrong password error every time, please reset it. I am in the office toady. Many thanks, Sam.",ACCOUNT_ACCESS
+Change my job title,"Good morning, Please update my job title on the satff directory and my signature. I have tried restarting. Can someone take a look?",OTHER
+Cannot open network folder,"Hello IT, I cannot reach the team files on the network drive from home. It was fine yesterday. Thanks.",NETWORK_VPN
+Building access card,"My door pass stopped working at the front entrance of the building. Many thnaks, Sam.",OTHER
+Files not updating,"Hello, The sync icon has been going round for hours with processing changes. Nothing has changed on my side. Many thanks, Sam.",SOFTWARE
+send as shared mailbox,"hello, i need to be able to send from the team shared address and the option is missing. this started this morning. thank you.",EMAIL
+Cannot approve sign-in prompt,"Good morning, My old handset is gone and the multi-factor request goes nowhere, so I cannot get past the login. It is quite urgent.",ACCOUNT_ACCESS
+request a new prgoram,"hello, can you add a licence for the design application to my machine? it happened after the weekend. many thanks, sam.",SOFTWARE
+change my job title,"hi, please update my job title on the staff directory and my signature.",OTHER
+outlook disconnected,"hi team, outlook shows disconnected at the bottom while webmail works fine. i am working from home. no rush.",EMAIL
+Building access card,"Hello, My door pass stopped working at the front entrance of the building. I have tried restarting. Many thanks, Sam.",OTHER
+cannot approve sign-in prompt,"my old handset is gone and the multi-factor request goes nowhere, so i cannot get past the login. no rush.",ACCOUNT_ACCESS
+Print job stuck,"I press print and nothing happens, the queue just flils up. It happened after the weekend. Thanks.",PRINTING
+My login has been bolcked,Sign-in refuses me with a message that the account is disabled until someone unlocks it. I have tried restarting. Can someone take a look?,ACCOUNT_ACCESS
+inbox storage warning,"hi, a warning appeared that my email storage is almost used up. this started this morning. many thanks, sam.",EMAIL
+Print job stuck,"Hi team, I press print and nothing happens, the queue just fills up.",PRINTING
+Files not updtaing,"Hello IT, The sync icon has been going round for hours with prcoessing changes. It happened after the weekend. Can someone take a look?",SOFTWARE
+Laptop will not turn on,"Hello IT, The laptop does not power on at all, the charger light is off. It was fine yesterday. Many thanks, Sam.",HARDWARE
+inbox storage warning,"hello it, a warning appeared that my email storage is almost used up. this started this morning. thank you.",EMAIL
+Camera black in Teams,"Hello, My camera shows a black picture whenever I join a video call. I am in the office today.",SOFTWARE
+send as shared mailbox,"hi team, i need to be able to send from the team shared address and the option is missing.",EMAIL
+Printer not in my list,"Hello IT, Please help me connect to the new printer and install the driver. Thanks.",PRINTING
+Left my laptop on the tarin,"Hi team, I left my bag with my laptop on the tarin and cannot find it.",HARDWARE
+Printer not in my list,"Hi tema, Please help me connect to the new printer and install the driver.",PRINTING
+Outlook disconnected,"Hello, Outlook shows disconnected at the bottom while webmail works fine. Can someone take a look?",EMAIL
+My account is sending spam,"Hi team, Colleagues say they are getting odd emails from my address that I did not write. It happened after the weekend. It is quite urgent.",EMAIL
+my account is senidng spam,"hi team, colleagues say they are getting odd emails from my address that i did not write. it happened after the weekend.",EMAIL
+camera black in teams,"hi, my camera shows a black picture whenever i join a video call. it happened after the weekend. it is quite urgent.",SOFTWARE
+Request a new program,Can you add a licence for the design application to my machine? Thank you.,SOFTWARE
+Not sure who to ask,"Good morning, Hello, is anyone there? I have a quick question about the office. Nothing has changed on my side.",OTHER
+Send as shared mailbox,"Hello, I need to be able to send from the team shared address and the option is missing. Can someone take a look?",EMAIL
+building access card,"hi, my door pass stopped working at the front entrance of the building. many thanks, sam.",OTHER
+Files not updating,"Good morning, The sync icon has been going round for hours with processing changes. It is quite urgent.",SOFTWARE
+Change my job title,Please update my job title on the staff directory and my signature.,OTHER
+building access card,"hi, my door pass stopped working at the front entrance of the building.",OTHER
+laptop will not turn on,"good morning, the laptop does not power on at all, the charger light is off. i am working from home.",HARDWARE
+Laptop will not turn on,"Good morning, The laptop does not power on at all, the charger light is off. I am in the office today.",HARDWARE
+vpn error from home,remote access to the office will not start and the client just spins. it is quite urgent.,NETWORK_VPN
+Camera blcak in Teams,"Hi team, My camera shows a black picture whenever I join a video call. I have tried restarting.",SOFTWARE
+Change my job title,"Hi, Please update my job title on the satff directory and my signature. I am working from home. Thank you.",OTHER
+Files not updating,The sync icon has been going round for hours with processing changes. I am working from home. Thanks.,SOFTWARE
+Building access card,"Hi team, My door pass stopped working at the front entrance of the building. No rush.",OTHER
+My account is sending spam,"Hi, Colleagues say they are getting odd emails from my address that I did not write. Please can you help.",EMAIL
+Printer not in my list,Please help me connect to the new printer and install the driver. Nothing has changed on my side.,PRINTING
+Left my laptop on the train,"Hi, I left my bag with my lapotp on the trian and cannot find it. I have treid restarting.",HARDWARE
+My account is sending spam,"Hello IT, Colleagues say they are getting odd emails from my address that I did not wirte. Can someone take a look?",EMAIL
+Undeliverable message,Outlook shows working offline and nothing I write gets sent. Please can you help.,EMAIL
+Not sure who to ask,"Hello, is anyone there? I have a quick question about the office.",OTHER
+Undeliverable message,"Hello IT, Outlook shows working offline and nothing I write gets sent. I am in the office today. No rush.",EMAIL
+request a new program,"hi team, can you add a licence for the design appilcation to my machine?",SOFTWARE
+Print job stuck,"Hello IT, I press print and nothing happens, the queue just fills up. It was fine yesterday. Many thanks, Sam.",PRINTING
+Inbox storage warning,A warning apperaed that my email storage is almost used up. I am in the office today. Thanks.,EMAIL
+cannot open network folder,"good morning, i cannot reach the team files on the network drive from home. nothing has changed on my side. it is qiute urgent.",NETWORK_VPN
+Change my job title,Please update my job title on the staff directory and my signature. I am in the office today. Please can you help.,OTHER
+Disk space low,"Hello, The machine hangs every few minutes and I cannot get any work done. Thanks.",HARDWARE
+Files not updating,"Hi, The sync icon has been going round for hours with processing changes. This started this morning. No rush.",SOFTWARE
+Print job stuck,"I press print and nothing happens, the queue just fills up. It happened after the weekend. Please can you help.",PRINTING
+ntework is down,"hello, the whole office seems to be offline and nboody can get online. i have tried restarting. thanks.",NETWORK_VPN
+Change my job title,"Good morning, Please update my job title on the staff directory and my signature. I have tried restarting. It is quite urgent.",OTHER
+Camrea black in Teams,My camera shows a black picture whenever I join a video call. I have tried restarting. Can someone take a loko?,SOFTWARE
+Left my laptop on the train,"Hi team, I left my bag with my laptop on the train and cannot find it. Thanks.",HARDWARE
+Printer not in my list,"Good morning, Please help me connect to the new printer and install the driver. It happened after the weekend. No rush.",PRINTING
+Files not updating,"Hello IT, The sync icon has been going round for hours with processing changes. It was fine yesterday. Many thanks, Sam.",SOFTWARE
+Cannot open network folder,"Hello, I cannot reach the team flies on the network drive from home.",NETWORK_VPN
+Request a new porgram,"Hi, Can you add a licence for the dseign application to my macihne? I am in the office today.",SOFTWARE
+Need a password reset,"Hi, Typing my password gives the wrong password error every time, please reset it. It was fine yesterday.",ACCOUNT_ACCESS
+Biulding access card,"Hi team, My door pass stopped working at the front entrance of the building. Nothing has changed on my side.",OTHER
+Change my job title,Please update my job title on the staff directory and my signature. It was fine yesterday.,OTHER
+Print job stuck,"I press print and nothing happens, the queue just fills up. It happened after the weekend.",PRINTING
+Cannot open network folder,"I cannot reach the team files on the network drive from home. Many thanks, Sam.",NETWORK_VPN
+Cannot open network folder,"Good morning, I cannot reach the team files on the network drive from home. I am in the office today.",NETWORK_VPN
+VPN error from home,Remtoe access to the office will not start and the client just spins. Thank you.,NETWORK_VPN
+Printer not in my list,"Good morning, Please help me connect to the new printer and install the drivre. Thank you.",PRINTING
+Cannot approve sign-in prompt,"Hi team, My old handset is gone and the multi-factor request goes nowhere, so I cannot get past the login. This started this morning.",ACCOUNT_ACCESS
+inbox storage warning,a warning appeared that my email storage is almost used up. i am in the office today. please can you help.,EMAIL
+Cannot aprpove sign-in prompt,"My old handset is gone and the multi-factor request goes nowhere, so I cannot get past the login. It is quite urgent.",ACCOUNT_ACCESS
+not sure who to ask,"hi, hello, is anyone there? i have a quick question about the office. it happened after the weekend. please can you help.",OTHER
+Change my job title,"Hello IT, Plaese update my job title on the staff directory and my signature. I have tired restarting. Thanks.",OTHER
+Cannot open network folder,"Hello, I cannot reach the team files on the network drive from home. I have tried restarting. Thanks.",NETWORK_VPN
+Printer not in my list,Please help me connect to the new printer and install the driver.,PRINTING
+chagne my job title,please update my job title on the staff directory and my signature. this started this morning. it is qiute urgent.,OTHER
+laptop will not turn on,"hello, the laptop does not power on at all, the charger light is off. i have tried restarting.",HARDWARE
+Change my job title,"Hi team, Please update my job title on the staff directory and my signature. Thanks.",OTHER
+cannot open network folder,"hi team, i cannot reach the team fiels on the network drive from home. it happened atfer the weekend. please can you help.",NETWORK_VPN
+Undeliverable message,"Hi team, Outlook shows working offline and nothing I write gets sent. Nothing has changed on my side. It is quite urgent.",EMAIL
+need a password reset,"typing my password gives the wrong password error every time, please rseet it. this started this morning. it is quite urgent.",ACCOUNT_ACCESS
+Cannot open network folder,"Hello, I cnanot reach the team files on the network dirve from home.",NETWORK_VPN
+VPN error from home,"Hello, Remote access to the office will not start and the client just spins. Thanks.",NETWORK_VPN
+Laptop will not turn on,"Hi team, The laptop does not power on at all, the charger light is off. It was fine yesterday.",HARDWARE
+Undeliverable message,Outolok shows working offilne and nohting I write gets sent. I am working from home. Can someone take a look?,EMAIL
+Change my job title,"Hi team, Please update my job title on the staff directory and my signature.",OTHER
+My login has been blocked,"Hi, Sign-in refuses me with a message that the account is disabled until someone unlocks it. I have tried restarting. No rush.",ACCOUNT_ACCESS
+Files not updating,"Hello IT, The sync icon has been going round for hours with porcessing changes. I am working from home. Many thanks, Sam.",SOFTWARE
+undeliverable message,outlook shows working offline and nothing i write gets sent. it happened after the weekend. please can you help.,EMAIL
+Change my job title,"Hi, Please update my job title on the staff directory and my signature. Many thanks, Sam.",OTHER
+Network is down,The whole office seems to be offline and nobody can get online. I am working from home.,NETWORK_VPN
+printer not in my list,"hello, plesae help me connect to the new printer and install the driver. i am in the office today.",PRINTING
+my account is sending spam,"hi, colleagues say they are getting odd emails from my address that i did not write. i am working from home. can someone take a look?",EMAIL
+cannot open network folder,"good morning, i cannot reach the team files on the network drive from home.",NETWORK_VPN
+Disk space low,"Hi, The machine hangs every few minutes and I cannot get any work done. Can someone take a look?",HARDWARE
+Need a password reset,"Good morning, Typing my password gives the wrong password error every time, please reset it. I am in the office today. It is quite urgent.",ACCOUNT_ACCESS
+My account is sending spam,"Hello, Colleagues say they are getting odd emails from my address that I did not write. It was fine yesterday. Please can you help.",EMAIL
+laptop will not turn on,"the laptop does not power on at all, the charger light is off. it was fine yesterday. it is quite urgent.",HARDWARE
+Building access card,"Hi team, My door pass stopped working at the front entrance of the building. It was fine yesterday. It is quite urgent.",OTHER
+VPN error from home,"Hi team, Remote access to the office will not start and the client just spins. It happened after the weekend.",NETWORK_VPN
+VPN error from home,Remote access to the office will not start and the client just sipns. It happened after the weekend.,NETWORK_VPN
+newtork is down,"hello, the whole office seems to be offline and nobdoy can get online. many thanks, sam.",NETWORK_VPN
+send as shared mailbox,"hi, i need to be able to send from the team shared address and the option is missing. it is quite urgent.",EMAIL
+vpn error from home,"good morning, remote access to the office will not start and the client just spins. no rush.",NETWORK_VPN
+Need a password reset,"Hi team, Typing my password gives the wrong password error every time, please reset it. I am in the office today. Can someone take a look?",ACCOUNT_ACCESS
+Request a new program,Can you add a licence for the design application to my machine? This started this morning. Can someone take a look?,SOFTWARE
+Building access card,My door pass stopped working at the fornt entrance of the building. Thank you.,OTHER
+Outlook disconnected,"Hello IT, Outlook shows disconnected at the bottom wihle webmail works fine. Please can you help.",EMAIL
+Undeliverable message,"Hi, Outlook shows worknig offline and nothing I wrtie gets sent. I am in the office today. Please can you help.",EMAIL
+Not sure who to ask,"Hi taem, Hello, is anyone tehre? I have a quick quesiton about the office. It is quite urgent.",OTHER
+change my job ttile,"hello, please update my job title on the staff directory and my signature.",OTHER
+Undeliverable message,"Good morning, Outlook shows working offilne and nothing I write gets sent. This started this morning. Thanks.",EMAIL
+Cannot approve sign-in prompt,"My old handset is gone and the multi-factor request goes nowhere, so I cannot get past the login. Nothing has changed on my side. Please can you help.",ACCOUNT_ACCESS
+My account is sending spam,"Good morning, Colleagues say they are getting odd emails from my address that I did not write. It happened after the weekend.",EMAIL
+Printer not in my list,Please help me connect to the new printer and install the driver. Thanks.,PRINTING
+VPN error from home,Remote access to the office will not start and the client just spins. I am working from home. Please can you hlep.,NETWORK_VPN
+Printer not in my list,"Good morning, Please help me connect to the new printer and install the driver. Many thanks, Sam.",PRINTING
+Send as shared mailbox,"Good morning, I need to be able to send from the team shared address and the option is missing. No rush.",EMAIL
+building access card,"hi team, my door pass stopped working at the front entrance of the building. i have tried restarting.",OTHER
+My account is sending spam,Colleagues say they are getting odd emails from my address that I did not wrtie. I am working from home. It is quite urgent.,EMAIL
+Need a password reset,"Typing my password gives the wrong password error every time, please reset it. Nothing has changed on my side.",ACCOUNT_ACCESS
+My account is sending spam,"Hi team, Colleagues say they are getting odd emails from my address that I did not write. Please can you help.",EMAIL
+Inbox storage warning,"Hello IT, A warning appeared that my email storage is almost used up. Many thanks, Sam.",EMAIL
+print job stcuk,"hello, i press print and nothing happens, the queue just fills up. i have tried restarting. can someone take a look?",PRINTING
+disk space low,"good morning, the machine hangs every few minutes and i cannot get any work done. no rush.",HARDWARE
+Printer not in my list,"Hello IT, Please help me connect to the new printer and install the driver. It was fine yesterday. Please can you help.",PRINTING
+Undeliverable message,"Hi team, Outlook shows working offline and nothing I write gets sent. It is quite urgent.",EMAIL
+outlook disconnected,"hello it, outlook shows disconnected at the bottom while webmail works fine. i am working from home. can someone take a look?",EMAIL
+Outlook disconnected,"Hi team, Outlook shows disconnected at the bottom while webmail works fine. I am in the office today. Can somenoe take a look?",EMAIL
+network is down,the whole office seems to be offline and nobody can get online. it was fine yesterday. can someone take a look?,NETWORK_VPN
+Cannot open network folder,I cannot reach the team files on the network drive from home. Nothing has changed on my side. Thank you.,NETWORK_VPN
+Laptop will not turn on,"Hi tema, The laptop does not power on at all, the charger lgiht is off. I am working from home.",HARDWARE
+My account is sending spam,"Hello IT, Colleagues say they are getting odd emails from my address that I did not write.",EMAIL
+Cannot open network folder,I cannot reach the team fiels on the network drive from home. It is quite urgent.,NETWORK_VPN
+Cannot approve sign-in prompt,"My old handset is gone and the multi-factor request goes nowhere, so I cannot get past the login. It was fine yesterday. Can someone take a look?",ACCOUNT_ACCESS
+my login has been blocked,"hello, sign-in refuses me with a message that the account is disabled until someone unlocks it. it is quite urgent.",ACCOUNT_ACCESS
+Print job stuck,"Good morning, I press prnit and nothing happens, the queue just fills up. This started this morning. No rush.",PRINTING
+network is down,the whole office seems to be offline and nobody can get online. i have tried restarting. please can you help.,NETWORK_VPN
+need a password reset,"hello, typing my password gives the wrong password error every time, please reset it.",ACCOUNT_ACCESS
+Inbox storage warning,A warning appeared that my email storage is almost used up.,EMAIL
+Left my laptop on the train,"Hi, I left my bag with my laptop on the train and cannot find it. I am working from home. No rush.",HARDWARE
+Disk space low,"Hello IT, The machine hangs every few minutes and I cannot get any work done. Nothing has chnaged on my side.",HARDWARE
+Not sure who to ask,"Hi, Hello, is anyone there? I have a quick question about the office. Nothing has changed on my side.",OTHER
+files not updating,"hello, the sync icon has been going round for hours with processing changes. i am in the office today. it is quite urgent.",SOFTWARE
+Printer not in my list,"Hello, Please help me connect to the new printer and install the driver. I have tried restarting. It is quite urgent.",PRINTING
+Change my job title,Please update my job title on the staff directory and my signature.,OTHER
+not sure who to ask,"hi team, hello, is anyone there? i have a quick question about the office. i am in the office today. no rush.",OTHER
+print job stuck,"hi, i press print and nothing happens, the quuee just fills up. i am working from hmoe. it is quite urgent.",PRINTING
+Printer not in my list,"Hello IT, Please help me connect to the new printer and install the driver. I am in the office today. It is quite urgent.",PRINTING
+Left my laptop on the train,"Hi team, I left my bag with my laptop on the tarin and cannot find it. I have tried restarting. Many thanks, Sam.",HARDWARE
+files not updating,"good morning, the sync icon has been going round for hours with processing changes. thanks.",SOFTWARE
+Building access card,"Hello, My door pass stopped wroking at the front entrance of the building.",OTHER
+Need a password reest,"Typing my password gives the wrong password error every time, please reset it. It is quite urgent.",ACCOUNT_ACCESS
+Need a password reset,"Hi, Typing my password gives the wrong password error every time, please reset it. Thank you.",ACCOUNT_ACCESS
+Cannot open network folder,"Hi team, I cannot reach the team files on the network drive from home. I have tried restartign. Many thanks, Sam.",NETWORK_VPN
+Change my job title,"Hi, Please update my job title on the staff directory and my signature.",OTHER
+cannot approve sign-in prompt,"my old handset is gone and the multi-factor request goes nowhere, so i cannot get past the login. this started this morning. can someone take a look?",ACCOUNT_ACCESS
+send as shared mailbox,"hello, i need to be able to send from the team shared address and the option is missing. nothing has changed on my side. can someone take a loko?",EMAIL
+Cannot approve sign-in prompt,"Good morning, My old handset is gone and the multi-factor request goes nowhere, so I cannot get past the login. Nothing has changed on my side. No rush.",ACCOUNT_ACCESS
+Disk space low,The machine hangs every few minutes and I cannot get any work done. Can someone take a look?,HARDWARE
+Disk space low,"Hello, The machine hangs every few minutes and I cannot get any work done. It happened after the weekend. It is quite urgent.",HARDWARE
+my login has been blocked,"hello, sign-in refuses me with a message that the account is disabled until someone unlocks it.",ACCOUNT_ACCESS
+need a password reset,"typing my password gives the wrong password error every time, please reset it. please can you help.",ACCOUNT_ACCESS
+print job stuck,"hello it, i prses print and nothing happens, the queue just fills up. i am worknig from home. it is quite urgent.",PRINTING
+Send as shared mailbox,"Good morning, I need to be able to send from the team shared address and the option is missing.",EMAIL
+Prnit job stuck,"Hi team, I press prnit and nothing happens, the queue just fills up. It happened after the weekend. It is quite urgent.",PRINTING
+Laptop will not turn on,"Hi, The laptop does not power on at all, the charger light is off. Please can you help.",HARDWARE
+Outlook disconnected,"Hello IT, Outlook shows disconnected at the bottom while webmail works fine. It happened after the weekend. Thanks.",EMAIL
+VPN error from home,"Hi, Remote access to the office will not start and the client just spins. It happened after the weekend.",NETWORK_VPN
+Camera black in Teams,My camera shows a black picture whenever I join a video call.,SOFTWARE
+Files not updating,The sync icon has been going round for hours with prcoessing changse. Please can you help.,SOFTWARE
+My login has been blocked,"Hello, Sign-in refuses me with a message that the account is disabled until someone unlocks it. It was fine yesterday. Thanks.",ACCOUNT_ACCESS
+Cannot approve sign-in prompt,"Good morning, My old handset is gone and the multi-factor request goes nowhere, so I cannot get past the login. It happened after the weekend.",ACCOUNT_ACCESS
+Need a password reset,"Good morning, Typing my password gives the wrong password error every time, please reset it. I am working from home.",ACCOUNT_ACCESS
+cannot approve sign-in prompt,"hi team, my old handset is gone and the multi-factor request goes nowhere, so i cannot get past the login. thakns.",ACCOUNT_ACCESS
+Inbox storage warning,"Good morning, A warning appeared that my email storage is almost used up.",EMAIL
+camera black in teams,"hello it, my cmaera shows a black picture whenever i join a video call. it was fine yesterday. thanks.",SOFTWARE
+VPN error from home,"Hello IT, Remote access to the office will not start and the client just spins. Many thanks, Sam.",NETWORK_VPN
+my login has been blocked,"good morning, sign-in reufses me with a message that the account is disabled until someone unlocks it. thank you.",ACCOUNT_ACCESS
+Camera black in Teams,"Hi team, My camera shows a black picture whenever I join a video call. I have tried restarting. It is quite urgent.",SOFTWARE
+My account is sending spam,"Good morinng, Colleagues say they are getitng odd emails from my address that I did not write. I have tried restarting. Can someone take a look?",EMAIL
+Cannot approve sign-in prompt,"Hello IT, My old handset is gone and the multi-factor request goes nowhere, so I cannot get past the login. I am in the office today. No rush.",ACCOUNT_ACCESS
+Undeliverable message,"Good morning, Outlook shows working offline and nothing I write gets sent. I am in the office today. It is quite urgent.",EMAIL
+Building access card,My door pass stopped working at the front entrance of the building. I have tried restarting.,OTHER
+Printer not in my list,"Hi team, Please help me connect to the new printer and install the driver. Thank you.",PRINTING
+Files not updating,"Hello IT, The sync icon has been going round for huors with processing changes.",SOFTWARE
+Camera black in Teams,My camera shows a black picture whenever I join a video call. It was fine yesterday.,SOFTWARE
+outlook disconnected,"good morning, outlook shows disconnected at the bottom while webmail works fnie. i am in the office today. please can you help.",EMAIL
+cannot open network folder,"hi, i cannot reach the team files on the network drive from home.",NETWORK_VPN
+Request a new program,"Can you add a lcience for the design application to my machine? Nothing has changed on my side. Many thanks, Sam.",SOFTWARE
+Change my job title,"Hi team, Please updtae my job title on the staff directory and my signature. Nothing has changed on my side.",OTHER
+Cannot open network folder,"Hi taem, I cannot reach the team files on the network drive from home. It is quite urgent.",NETWORK_VPN
+network is down,the whole office seems to be offline and nobody can get online. nothing has changed on my side. it is quite urgent.,NETWORK_VPN
+my login has been blocked,"hello it, sign-in refuses me with a message that the account is disabled until someone unlocks it. i am working from home. thanks.",ACCOUNT_ACCESS
+Cannot approve sign-in prompt,"Good morning, My old handset is gone and the multi-factor request goes nowhere, so I cannot get past the login. Can someone take a look?",ACCOUNT_ACCESS
+Not sure who to ask,"Good morning, Hello, is anyone there? I have a quick question about the office. Many thanks, Sam.",OTHER
+left my laptop on the train,"hello it, i left my bag with my laptop on the train and cannot find it. plaese can you help.",HARDWARE
+Outlook disconnected,"Good morning, Outlook shows disconnected at the bottom while webmail works fine. I am in the office today. Thnaks.",EMAIL
+not sure who to ask,"hello, is anyone there? i have a quick question about the office. it was fine yesterday. tahnk you.",OTHER
+outlook disconnected,outlook shows disconnected at the bottom while webmail works fnie. nothing has changed on my side. thank you.,EMAIL
+Inbox storage warning,"Hi team, A warning appeared that my email storage is almost used up. I am in the office today. Please can you help.",EMAIL
+Building access card,My door pass stopped working at the front entrance of the building. I have tried restarting. Please can you help.,OTHER
+Undeliverable message,Outlook shows working offline and nothing I write gets sent. I am in the office today. No rush.,EMAIL
+My login has been blocked,"Hello IT, Sign-in refuses me with a message that the accuont is disabled until someone unlocks it. I am working from home. It is quite urgent.",ACCOUNT_ACCESS
+Change my job title,"Good morning, Please update my job title on the staff directroy and my signature. Thank you.",OTHER
+cannot open network folder,"hello, i cannot reach the team files on the network drive from home. it happened after the weekend. no rush.",NETWORK_VPN
+Inbox storage warning,"Hi, A warning appeared that my email storage is almost used up. It happened after the weekend. Many thanks, Sam.",EMAIL
+Camera black in Teams,"My camera shows a black picture whenever I join a video call. I am working from home. Many thanks, Sam.",SOFTWARE
+Laptop will not turn on,"The laptop does not power on at all, the charger light is off. It is quite urgent.",HARDWARE
+Files not updaitng,"Hello, The sync icon has been going round for hours with processing changes. This started this morning.",SOFTWARE
+Print job stuck,"I press print and nothing happens, the queue just fills up.",PRINTING
+Print job stuck,"I press print and nothing happens, the queue just fills up. I am in the office today. Many thanks, Sam.",PRINTING
+Cannot open network folder,"Hello, I cannot reach the team files on the network drive from home. I am in the office today. Thank you.",NETWORK_VPN
+network is down,"hello, the whole office seems to be offline and nobody can get online.",NETWORK_VPN
+Camera black in Teams,"Hi, My camera shows a black picture whenever I join a video call. I am working from home. Thanks.",SOFTWARE
+Undeliverable message,Outlook shows working offline and nothing I write gets sent. Nothing has changed on my side. Please can you help.,EMAIL
+Files not updating,"Hello, The sync icon has been going round for hours with processing changes. Many thanks, Sam.",SOFTWARE
+Camera black in Teams,My camera shows a black picture whenever I join a video call. I have tried restarting. Can someone take a look?,SOFTWARE
+need a password reset,"hello, typing my password gives the wrong password error every time, please reset it. please can you help.",ACCOUNT_ACCESS
+Left my laptop on the train,"Hello, I left my bag with my laptop on the train and cannot find it. It happened after the weekend.",HARDWARE
+cannot open network folder,i cannot reach the team files on the network drive from home. it is quite urgent.,NETWORK_VPN
+my account is sending spam,"hello it, colleagues say they are getting odd emails from my address that i did not write. i have tried restarting. please can you help.",EMAIL
+Printer not in my list,"Hi, Please help me connect to the new printer and install the driver. I am worknig from home.",PRINTING
+left my laptop on the train,i left my bag with my laptop on the train and cannot find it. this started this morning. please can you help.,HARDWARE
+Outlook disconnected,"Good morning, Outlook shows disconnected at the bottom while webmail works fine. No rush.",EMAIL
+Not sure who to ask,"Hi, Hello, is anyone there? I have a quick question about the offcie. Thanks.",OTHER
+Print job stuck,"Hi team, I press print and ntohing happens, the queue just fills up. It was fine yesterday. Thanks.",PRINTING
+Left my laptop on the train,"Hi, I left my bag with my laptop on the train and cannot find it. Nothing has changed on my side. Can someone take a look?",HARDWARE
+undeliverable message,"hi team, outlook shows working offline and nothing i write gets sent. i am working from home.",EMAIL
+disk space low,"good morning, the machine hangs every few minutes and i cannot get any work done. i have tried restarting.",HARDWARE
+Building access card,My door pass stopped working at the fornt entrance of the building. Thank you.,OTHER
+Network is down,"Good morning, The whloe office seems to be offline and nobody can get online. I am working from home. It is quite urgent.",NETWORK_VPN
+Camera black in Teams,"Hi team, My camera shows a black picture whenever I join a video call. I have tried restarting.",SOFTWARE
+Outlook disconnected,Outlook shows disconnected at the bottom while webmail works fine. I am in the office today. Can smoeone take a look?,EMAIL
+My account is sending spam,"Hi, Colleagues say they are getting odd emails from my address that I did not write. I am in the office today. Many thanks, Sam.",EMAIL
+Change my job title,"Hello, Please update my job title on the staff directory and my signature. No rush.",OTHER
+My login has been blocked,"Good morning, Sign-in refuses me with a message that the account is disabled until someone unlocks it. It happened after the weekend.",ACCOUNT_ACCESS
+Need a password reset,"Typing my password gives the wrong password error every time, please reset it. It was fine yesterday.",ACCOUNT_ACCESS
+cannot approve sign-in prompt,"hi team, my old handset is gone and the multi-factor request goes nowhere, so i cannot get past the login. it was fine yesterday. please can you help.",ACCOUNT_ACCESS
+Request a new program,"Hello IT, Can you add a lcience for the design application to my machine? This started this morning.",SOFTWARE
+Network is down,The whole office seems to be offline and nobody can get online. Nothing has changed on my side. No rush.,NETWORK_VPN
+send as shared mailbox,"good morning, i need to be able to send from the team shared address and the option is missing. it was fine yesterday.",EMAIL
+My login has been blocked,"Hello IT, Signi-n refuses me with a message that the account is disabled until someone unolcks it.",ACCOUNT_ACCESS
+Outlook disconnected,"Hi team, Outlook shows disconnected at the bottom while webmail works fine. Nothing has changed on my side. Can someone take a look?",EMAIL
+Left my laptop on the train,I left my bag with my laptop on the train and cannot find it. It was fine yesterday. Can someone take a look?,HARDWARE
+need a password reset,"hi, typing my password gives the wrong password error every time, please reset it. it was fine yetserday.",ACCOUNT_ACCESS
+Cannot open network folder,"Hello, I cannot reach the team files on the network drive from home. I am in the office today.",NETWORK_VPN
+Disk space low,"Hi team, The machine hangs every few minutes and I cannot get any work dnoe. I have tried restarting. Thanks.",HARDWARE
+Building access card,"Hi, My door pass stopped working at the front entrance of the building. I have tired restarting.",OTHER
+Inbox storage warning,"Hi, A warning appeared that my email storage is almost used up. I am in the office today. No rush.",EMAIL
+cannot approve sig-nin prompt,"good morning, my old handset is gone and the multi-factor request goes nowhere, so i cannot get past the login. it was fine yesterday.",ACCOUNT_ACCESS
+VPN error from home,Remote access to the office will not start and the client just spins. It happened after the weekend. Thanks.,NETWORK_VPN
+my login has been blocked,"hello it, sign-in refuses me with a message that the account is diasbled until someone unlocks it. i am in the office today. no rush.",ACCOUNT_ACCESS
+Send as shared mailbox,"Hello IT, I need to be able to send from the team shared address and the otpion is missing. This started this morning. Thanks.",EMAIL
+inbox storage warning,"good morning, a warning appeared that my email storage is almost used up. i am working from hoem. please can you hepl.",EMAIL
+Printer not in my list,Please help me connect to the new printer and install the driver.,PRINTING
+Not sure who to ask,"Hello, is anyone there? I have a quick question about the office.",OTHER
+Cannot approve sign-in prompt,"Hi, My old handset is gone and the multi-factor request goes nowhere, so I cannot get past the login. It happened after the weekend. Thanks.",ACCOUNT_ACCESS
+Cannot open network folder,"Hello, I cannot reach the team files on the network drive from home. Nothing has changed on my side.",NETWORK_VPN
+network is down,"good morning, the whole office seems to be offline and nobody can get online.",NETWORK_VPN
+Request a new program,"Hello, Can you add a licence for the design application to my machine? Nothing has changed on my side. Thanks.",SOFTWARE
+cannot open network folder,"hello it, i cannot reach the team files on the network drive from home. i am in the office toady. no rush.",NETWORK_VPN
+cannot approve sing-in prompt,"hi team, my old handset is gone and the multi-factor request goes nowhere, so i cannot get past the login. it hapepned after the weekend.",ACCOUNT_ACCESS
+My account is sending spam,"Hi team, Colleagues say they are getting odd emails from my address that I did not write. No rush.",EMAIL
+Left my laptop on the train,"Good morning, I left my bag with my laptop on the train and cannot find it. I have tried restarting. Many thanks, Sam.",HARDWARE
+printer not in my list,"good morning, please help me connect to the new printer and install the driver. nothing has changed on my side. can someone take a look?",PRINTING
+Change my job title,"Hi team, Please update my job title on the staff directory and my signature. Please can you help.",OTHER
+Cannot approve sign-in prompt,"My old handset is gone and the multi-factor request goes nowhere, so I cannot get past the login. It happened after the weekend.",ACCOUNT_ACCESS
+Disk space low,"Hello IT, The machine hangs every few mniutes and I cannot get any work done. This started this morning. Thanks.",HARDWARE
+Laptop will not turn on,"Good morning, The laptop does not power on at all, the charger light is off. This started this morning.",HARDWARE
+my login has been blocked,sign-in refuses me with a message that the account is disabled until someone unlocks it. it happened after the weekend. thanks.,ACCOUNT_ACCESS
+Need a password reset,"Hello, Typing my password gives the wrong password error every time, please reset it. Thanks.",ACCOUNT_ACCESS
+need a password reset,"typing my password gives the wrong password error every time, please reset it. plaese can you help.",ACCOUNT_ACCESS
+Laptop will not turn on,"Hello, The latpop does not power on at all, the charger light is off. Nothing has changed on my side. Thanks.",HARDWARE
+Network is down,The whole office seems to be offline and nobody can get online. I am working from home. Thnak you.,NETWORK_VPN
+Not sure who to ask,"Hello, Hello, is anyone there? I have a quick question about the office. This started this morning.",OTHER
+Left my laptop on the train,"Hello IT, I left my bag with my laptop on the train and cannot find it. This started this morning. Can someone take a look?",HARDWARE
+Cmaera black in Teams,"Hi team, My camera shows a black picture whenever I join a video call. No rush.",SOFTWARE
+my account is sending spam,"hello, colleagues say they are getting odd emails from my address that i did not write. nothing has changed on my side. no rush.",EMAIL
+Building access card,"Hi team, My door pass stopped working at the front entrance of the building. I have tried restarting. No rush.",OTHER
+Camera black in Teams,"Hi, My camera shows a black picture whenever I join a video call. This started this morning. Can someone take a look?",SOFTWARE
+network is down,"good morning, the whole office seems to be offline and nobody can get online. this started this morning. no rush.",NETWORK_VPN
+Undeliverable message,"Good morning, Outlook shows working offline and nothing I write gets sent. Please can you help.",EMAIL
+my account is sending spam,"hi team, colleagues say they are getting odd emails from my address that i did not write. this started this morning.",EMAIL
+not sure who to ask,"hello, hello, is anyone there? i have a quick question about the office. thanks.",OTHER
+Not sure who to ask,"Hello IT, Hello, is anyone there? I have a quick qeustion about the office. Please can you help.",OTHER
+VPN error from home,"Hello, Remote access to the office will not strat and the client just spins. It was fine yesterday. Thank you.",NETWORK_VPN
+Outlook disconnected,"Hello, Outlook shows disconnected at the bottom while webmail works fine. I am in the office today. No rush.",EMAIL
+Request a new program,"Hello, Can you add a licence for the design application to my machine? I am in the office today. Many thanks, Sam.",SOFTWARE
+not sure who to ask,"hi team, hello, is anyone there? i have a quick question about the ofifce.",OTHER
+inbox storage warning,"hi team, a warning appeared that my email storage is almost used up. this started this morning. thank you.",EMAIL
+Undeliverable message,Outlook shows working offline and nothing I write gets sent. This started this morning. No rush.,EMAIL
+Undeliverable message,Oultook shows working offline and nothing I write gets sent. This started this morning.,EMAIL
+Left my laptop on the tarin,I left my bag with my laptop on the train and cannot find it. It happeend after the weekend.,HARDWARE
+laptop will not turn on,"hi, the laptop does not power on at all, the charger light is off. nothing has changed on my sied. thank you.",HARDWARE
+Undeliverable message,"Outlook shows working offline and nothing I write gets sent. I am in the office today. Many thanks, Sam.",EMAIL
+change my job title,"hi, please update my job title on the staff directory and my signature. i am working from home.",OTHER
+Undeliverable message,"Hello IT, Outlook shows working offline and nothing I write gets sent. I have tried restarting. Can someone take a look?",EMAIL
+My login has been blocked,Sign-in refuses me with a message that the account is disabled until someone unlocks it. I am working from home.,ACCOUNT_ACCESS
+Cannot approve sign-in prompt,"Hello IT, My old handset is gone and the multi-afctor request goes nowhere, so I cannot get past the lgoin. It happened afetr the weekend.",ACCOUNT_ACCESS
+send as shared mailbox,i need to be able to send from the team shared address and the option is missign.,EMAIL
+Printer not in my list,"Good morning, Please help me connect to the new printer and install the driver. Nothing has changed on my side. Many thanks, Sam.",PRINTING
+send as shared mailbox,"hi taem, i need to be able to send from the team shared address and the option is missing. it happened after the weekend.",EMAIL
+my login has been blocked,"sign-in refuses me with a message that the account is disabled until someone unlocks it. i am in the office today. many thanks, sam.",ACCOUNT_ACCESS
+Cannot approve sign-in prompt,"Hi team, My old hnadset is gone and the multi-factor request goes nowhere, so I cannot get past the login. It was fine yesterday. Thanks.",ACCOUNT_ACCESS
+cannot open network folder,"hello it, i cannot reach the team files on the network drive from home.",NETWORK_VPN
+my account is sending spam,"hi team, colleagues say they are getting odd emails from my address that i did not write. can someone take a look?",EMAIL
+Building access card,"Hello, My door pass stopped working at the front entrance of the building. This started this morning. Can someone take a look?",OTHER
+printer not in my list,"good morning, please help me connect to the new printer and install the driver. nothing has changed on my side. no rush.",PRINTING
+Network is down,The whole office seems to be offline and nobody can get online.,NETWORK_VPN
+Network is down,"Hello, The whole office seems to be offline and nobody can get online. I am working from home. Can someone take a look?",NETWORK_VPN
+Need a password reset,"Hi team, Typing my password gives the wrong password error every time, please reset it. I am in the office today.",ACCOUNT_ACCESS
+Camera black in Teams,My camera shows a black picture whenever I join a video call. Nothing has changed on my side. Please can you help.,SOFTWARE
+VPN error from home,"Hello, Remote access to the office will not start and the client just spins. It happened after the weekend. Many thanks, Sam.",NETWORK_VPN
+Request a new program,Can you add a licence for the design application to my machine? It was fine yesterday. It is quite urgetn.,SOFTWARE
+inbox storage warning,"hi, a warning appeared that my email storage is almost used up. it was fine yesterday. many thanks, sam.",EMAIL
+left my laptop on the train,"hi, i left my bag with my laptop on the train and cannot find it. please can you help.",HARDWARE
+disk space low,"hi, the machine hangs every few minutes and i cannot get any work done. i am working from home. thank you.",HARDWARE
+Not sure who to ask,"Hlelo, is anyone there? I have a quick question about the office. It was fine yesterday.",OTHER
+Request a new program,"Hi team, Can you add a licence for the design application to my machine? It happened after the weekend. Thanks.",SOFTWARE
+my lgoin has been blocked,"good morning, sign-in refuses me with a message that the account is disabled until someone unlocks it. many thanks, sam.",ACCOUNT_ACCESS
+VPN error from home,"Good morning, Remote access to the office will not start and the client just spins. I have treid restarting. No rush.",NETWORK_VPN
+Outlook disconnected,"Hello IT, Outlook shows disconnected at the bototm while webmail works fine. It is quite urgent.",EMAIL
+send as shared mailbox,"hello, i need to be able to send from the team shared address and the option is missing. nothing has changed on my side. thanks.",EMAIL
+Outlook disconnected,Outlook shows disconnected at the bottom while webmail works fine. I have tried restarting. Thanks.,EMAIL
+Left my laptop on the train,"Hi, I left my bag with my laptop on the train and cannot find it. Nothing has changed on my side. It is quite ugrent.",HARDWARE
+building access card,"hi team, my door pass stopped working at the front entarnce of the building. this started this morning.",OTHER
+Undeliverable message,"Hello, Outlook shows working offline and nothing I write gets sent. I have tried restarting. Can someone take a look?",EMAIL
+Send as shared mailbox,"Good morning, I need to be able to send from the team shared address and the option is missing. Nothing has changed on my side.",EMAIL
+Printer not in my list,"Hello, Please help me connect to the new printer and install the driver. It is quite urgent.",PRINTING
+Not sure who to ask,"Hello IT, Hello, is anyone there? I have a quick question about the office. It happened after the weekend. No rush.",OTHER
+Not sure who to ask,"Hello, is anyone there? I have a quick question about the office. It happened after the weekend.",OTHER
+My account is sending spam,"Hi, Colleagues say they are getting odd emails from my address that I did not write. I have tried restarting. Thanks.",EMAIL
+inbox sotrage warning,a warning appeared that my email storage is amlost used up. thank you.,EMAIL
+Canont approve sign-in prompt,"Hi, My old handset is gone and the multi-factor request goes nowhere, so I cannot get past the login. I have tried restarting. Can someone take a look?",ACCOUNT_ACCESS
+Files not updating,"Good morning, The sync icon has been going round for hours with processing changes.",SOFTWARE
+Not sure who to ask,"Hi team, Hello, is anyone there? I have a quick question about the office.",OTHER
+Need a password reset,"Typing my password gives the wrong password error every time, please reset it. Please can you help.",ACCOUNT_ACCESS
+Undeliverable message,Outlook shows working offline and nothing I write gets sent. Nothing has changed on my side.,EMAIL
+cannot open network folder,"hi, i cannot reach the team files on the network drive from home. this statred this morning. thanks.",NETWORK_VPN
+Camera black in Teams,"Hello IT, My camera shows a black picture whenever I join a video call.",SOFTWARE
+Left my laptop on the train,"Hello IT, I left my bag with my laptop on the train and cannot find it. This started this morning. Please can you help.",HARDWARE
+change my job title,"hello, please update my job title on the stfaf directory and my signature. it happened after the weekedn. no rush.",OTHER
+Network is down,"Hi, The whole office seems to be offline and nobody can get online. I have tried restarting. Thank you.",NETWORK_VPN
+Undeliverable message,"Hello, Outlook shows working offline and nothing I write gets sent. I am working from home. Please can you help.",EMAIL
+Files not updating,"Hello IT, The sync icon has been going round for hours with processing changes. Many thanks, Sam.",SOFTWARE
+my lgoin has been blocked,sign-in refuses me with a message that the account is disabled until someone unlocks it. it happened after the weekend. please can you help.,ACCOUNT_ACCESS
+Inbox storage warning,A warning appeared that my email storage is almost used up. It was fine yesterday. Can someone take a look?,EMAIL
+My account is sending spam,"Good morning, Colleagues say they are getting odd emails from my address that I did not write. This started this morning. Thnak you.",EMAIL
+network is down,"hi team, the whole office seems to be offline and nobody can get online. i have tried restarting. please can you help.",NETWORK_VPN
+VPN error from home,"Hi team, Remote access to the ofifce will not start and the client just spins. I am working from home. No rush.",NETWORK_VPN
+Building access card,My door pass stopped working at the front entrance of the building. It happened after the weekend.,OTHER
+My login has been blocked,Sign-in refuses me with a message that the account is disabled until someone unlocks it. I am working from home. Please can you help.,ACCOUNT_ACCESS
+Cannot open network folder,"Hello IT, I cannot reach the team files on the network drive from home. I am working from home. Thank you.",NETWORK_VPN
+Network is down,"The whole office seems to be offline and nobody can get online. This started this mornnig. Many thanks, Sam.",NETWORK_VPN
+My account is sending spam,"Hello IT, Colleagues say they are gettnig odd emails from my address that I did not write. No rush.",EMAIL
+Disk space low,"Hello, The machine hangs every few minutes and I cannot get any work done. It happened after the weekend.",HARDWARE
+Disk space low,"Hi team, The machine hangs every few minutes and I cannot get any work done. It is quite urgent.",HARDWARE
+My account is sending spam,Colleagues say they are getting odd emails from my address that I did not write. I am in the office today. Please can you help.,EMAIL
+inbox storage warning,"hi, a warning appeared that my email storage is almost used up. this started this morning.",EMAIL
+request a new program,can you add a licence for the design application to my machine? it is quite urgent.,SOFTWARE
+Network is down,"Hello IT, The whole office seems to be offline and nobody can get online. It is quite urgent.",NETWORK_VPN
+vpn error from home,"hi, remote access to the office will not start and the client just spins. can someone take a look?",NETWORK_VPN
+Cannot open network folder,"Hi team, I cannot reach the team files on the network drive from home. I have tried restarting.",NETWORK_VPN
+building access card,"good morning, my door pass stopped working at the front entrance of the building. it is quite urgent.",OTHER
+Buildnig access card,My door pass stopped working at the front entrance of the building. It was fine yesterday. Please can you help.,OTHER
+Send as shared mailbox,"Hello, I need to be able to send from the team shared address and the option is missing. It was fine yesterday. It is quite urgent.",EMAIL
+Cnanot open network folder,"Hello IT, I cannot reach the team files on the network drive from home. Thanks.",NETWORK_VPN
+Builidng access card,"Hi team, My door pass stopped working at the front entrance of the building. I am in the office today. Thank you.",OTHER
+printer not in my list,please help me connect to the new printer and install the driver. nothing has changed on my sdie. thank you.,PRINTING
+Outlook disconnected,"Hello, Outlook shows disconnected at the bottom while webmail works fine. Thank you.",EMAIL
+Change my job title,"Hi, Please update my job title on the staff directory and my signature. It happened after the weekend. It is quite urgent.",OTHER
+Send as shared mailbox,I need to be able to send from the team shared address and the option is missing. No rush.,EMAIL
+Disk space low,The machine hangs every few minutes and I cannot get any work done. Nothing has changed on my side. Thank you.,HARDWARE
+My login has been blocked,Sign-in refuses me with a message that the account is disabled until someone unlocks it. It was fine yesterday. Please can you help.,ACCOUNT_ACCESS
+files not updating,"good morning, the sync icon has been going round for hours with processing changes. it is quite urgent.",SOFTWARE
+Send as shared mailbox,"Good morning, I need to be able to send from the team shared address and the option is missing. I am in the office today.",EMAIL
+Outlook disconnected,"Hi, Outlook shows disconnected at the bottom while webmail works fine. Thnak you.",EMAIL
+not sure who to ask,"hello it, hello, is anyone there? i have a quick question about the office. it was fine yesterday.",OTHER
+Cannot open network folder,"Hello, I cannot reach the team files on the network drive from home. It was fine yesterday.",NETWORK_VPN
+Camera black in Teams,My camera shows a black pictrue whenever I join a video call. I am working from home. Can someone take a look?,SOFTWARE
+Camera black in Teams,"Hi team, My camera shows a black picture whenever I join a video call. I am working from home. Please can you help.",SOFTWARE
+Need a password reset,"Hello, Typing my password gives the wrong password error every tiem, please reset it. Thank you.",ACCOUNT_ACCESS
+my account is sending spam,"hi team, colleagues say they are getting odd emails from my address that i did not write. i have tried retsarting. no rush.",EMAIL
+Print job stuck,"Hi team, I press print and nothing happesn, the queue just fills up. It is quite urgent.",PRINTING
+Print job stuck,"Hi, I prses print and nothing happens, the queue just fills up. Many thanks, Sam.",PRINTING
+Send as shared mailbox,"Hi team, I need to be able to send from the team shared address and the option is missing. Thnak you.",EMAIL
+Printer not in my list,Please help me connect to the new printer and install the driver. I have tried restaritng.,PRINTING
+Files not updating,The sync icon has been going round for hours with processing changes. It was fine yesterday. No rush.,SOFTWARE
+inbox storage warning,"good morning, a warning appeared that my email storage is almost used up. nothing has changed on my side. can somoene take a look?",EMAIL
+Network is down,"Hello, The whole office seems to be offline and nobody can get online. This started this morning. Thanks.",NETWORK_VPN
+print job stuck,"hi, i press print and nohting happens, the queue just fills up. nothing has changed on my sdie. thank you.",PRINTING
+My account is sending spam,"Hello, Colleagues say they are getting odd emails from my address that I did not write. Thanks.",EMAIL
+Not sure who to ask,"Hello, Hello, is anyone there? I have a quick question about the office. Many thanks, Sam.",OTHER
+Not sure who to ask,"Hello, Hello, is anyone there? I have a quick question about the office. I have tried restarting. Many thanks, Sam.",OTHER
+cannot approve sign-in prompt,"hello, my old handset is gone and the multi-factor request goes nowhere, so i cannot get past the login.",ACCOUNT_ACCESS
+left my laptop on the train,i left my bag with my lapotp on the train and cannot find it. this started this morning.,HARDWARE
+Need a password reset,"Hello, Typing my password gives the wrong password error every time, please reset it. I am in the office today.",ACCOUNT_ACCESS
+building access card,my door pass stopped working at the front entrance of the building. i have tried restarting. can someone take a look?,OTHER
+Laptop will not turn on,"Hello IT, The laptop does not power on at all, the charger light is off. No rush.",HARDWARE
+outlook disconnected,"hello it, outlook shows disconnected at the bottom while webmail works fine. this statred this morning. please can you help.",EMAIL
+Undeliverable message,"Hello, Outlook shows working offline and nothing I write gets sent. It was fine yesterday. Many thanks, Sam.",EMAIL
+Files not updating,"Good morning, The sync icon has been going round for hours with processing changes. Many thanks, Sam.",SOFTWARE
+Left my laptop on the train,"Hi, I left my bag with my laptop on the train and cannot find it.",HARDWARE
+Camera black in Teams,"Good morning, My camera shows a black picture whenever I join a video call. It was fine yesterday. Please can you help.",SOFTWARE
+Send as shared mailbox,"Hello, I need to be able to send from the team shared address and the option is missing. I am working from home. Thanks.",EMAIL
+My login has been blocked,"Hello, Sign-in refuses me with a message that the account is disabled until someone unlocks it. Many thanks, Sam.",ACCOUNT_ACCESS
+vpn error from home,remote access to the office will not start and the client just spins. i am working from home.,NETWORK_VPN
+print job stuck,"hello, i press print and nothing happens, the queue just fills up. i have tried restarting. many thanks, sam.",PRINTING
+my login has been blocked,"hi team, sign-in refuses me with a message that the account is disabled until someone unlocks it. i have tried restarting. thanks.",ACCOUNT_ACCESS
+Send as shared mailbox,"Good morning, I need to be able to send from the team shared address and the option is missing. Thank you.",EMAIL
+my login has been blocked,"hi, sign-in refuses me with a message that the account is disabled until someone unlocks it. this started this morning. it is quite urgent.",ACCOUNT_ACCESS
+VPN error from home,"Hello, Remote access to the office will not start and the client just spins. This started this morning.",NETWORK_VPN
+printer not in my list,"hello, please help me connect to the new printer and install the drvier. nothing has changed on my side. no rush.",PRINTING
+Send as shared mailbox,"Hello, I need to be able to send from the team shared address and the option is missing. It happened after the weekend. Many thanks, Sam.",EMAIL
+Building access card,"Good morning, My door pass stopped working at the front entrance of the building. Nothing has changed on my side.",OTHER
+request a new program,"hi, can you add a licence for the design application to my machine? it was fine yesterday. please can you help.",SOFTWARE
+inbox stroage warning,"hi team, a warning appeared that my email storage is almost used up. i have tried restarting. thanks.",EMAIL
+files not updating,the sync icon has been giong round for hours with processing changes. i have tried restarting. thanks.,SOFTWARE
+Inbox storage warning,"A warning appeared that my email storage is almost used up. It was fine yestedray. Many thanks, Sam.",EMAIL
+undeliverable message,"good morning, outlook shows working offline and nothing i write gets sent. i have tried restarting. it is quite urgent.",EMAIL
+Inbox storage warning,"Hi, A warning appeared that my email storage is almost used up. It happened after the weekend.",EMAIL
+laptop will not turn on,"hello it, the laptop does not power on at all, the charger light is off. many thanks, sam.",HARDWARE
+Outlook disconnected,Outlook shows disconnected at the bottom while webmail works fine. I am working from home.,EMAIL
+cannot open network folder,"hello it, i cannot reach the team files on the network drive from home.",NETWORK_VPN
+Inbox storage warning,"Good morning, A warning appeared that my email storage is almost used up. It happened after the weekend. Many thanks, Sam.",EMAIL
+Print job stuck,"Hi, I press print and nothing happens, the queue just fills up. Thanks.",PRINTING
+Disk space low,"Hi, The machine hangs every few minutes and I cannot get any work done. Nothing has changed on my side.",HARDWARE
+Undeliverable message,"Good morning, Outlook shwos working offline and nothing I write gets sent. It was fine yesterday. It is quite urgent.",EMAIL
+vpn error from home,"good morning, remote access to the office will not start and the client just spins. it is quite urgent.",NETWORK_VPN
+printer not in my list,"hello it, please help me connect to the new printer and install the driver. nothing has changed on my side. can someone take a look?",PRINTING
+Undeliverable message,"Hi team, Outlook shows working offline and nothing I write gets sent. I have tried restarting.",EMAIL
+Disk space low,"Good morning, The machine hangs every few minutes and I cannot get any work doen. Nothing has changed on my side. Thanks.",HARDWARE
+Laptop will not turn on,"Hi, The laptop does not power on at all, the charger light is off. Thanks.",HARDWARE
+vpn error from home,"hi team, remote access to the office will not satrt and the client just spins. nothing has changed on my side.",NETWORK_VPN
+disk space low,the machine hangs every few minutes and i cannot get any work done. this started this morning.,HARDWARE
+network is down,"hi team, the whole office seems to be offline and nobody can get online. it happened after the weekend. no rush.",NETWORK_VPN
+Cannot approve sign-in prompt,"Hello IT, My old handset is gone and the multi-factor request goes nowhere, so I cannot get past the login. Many thanks, Sam.",ACCOUNT_ACCESS
+My login has been blocked,"Hi team, Sign-in refuses me with a message that the account is disabled until someone unlocks it. I am working from home. Many thanks, Sam.",ACCOUNT_ACCESS
+VPN error from home,"Hi, Remote access to the office will not start and the client just spins. I have tried restarting.",NETWORK_VPN
+Disk space low,"Hello IT, The machine hangs every few minutes and I cannot get any work done. It was fine yesterday.",HARDWARE
+Send as shared mailbox,"Good morning, I need to be able to send from the team shared address and the option is missing. Please can you help.",EMAIL
+Inbox storage warning,A warning apepared that my email storage is almost used up. I am in the office today.,EMAIL
+VPN error from home,Remote access to the office will not start and the client just spins. It happened after the weekend. Please can you help.,NETWORK_VPN
+Cannot open network folder,I cannot reach the team files on the netowrk drive from home.,NETWORK_VPN
+outlook disconnected,"hello, outlook shows disconnected at the bottom while webmail works fine.",EMAIL
+Printer not in my list,Please help me connect to the new printer and install the driver. This started this morning. Thank you.,PRINTING
+Inbox storage warning,"Hello IT, A warning appeared that my email storage is almost used up. It was fine yesterday. Many thanks, Sam.",EMAIL
+Print job stuck,"Good morning, I press print and nothing happens, the queue just flils up. This started this morning. Thank you.",PRINTING
+Laptop will not turn on,"Hello IT, The laptop does not power on at all, the charger light is off.",HARDWARE
+print job stuck,"hi, i press print and nohting happens, the queue just fills up. thanks.",PRINTING
+Left my laptop on the train,"Hello, I left my bag with my laptop on the trian and cannot find it. This started this morning.",HARDWARE
+Network is down,"Hello, The whole office seems to be offline and nobody can get online.",NETWORK_VPN
+Camera black in Teams,"Good morning, My camera shows a black picture whenever I join a video call. No rush.",SOFTWARE
+my account is sending spam,colleagues say they are getting odd emails from my address that i did not write.,EMAIL
+Inbox storage warning,"Good morning, A warnnig appeared that my email storage is almost used up. It happened after the wekeend.",EMAIL
+Need a password reset,"Typing my password gives the wrong password error every time, please reset it. I have tried restarting. Can soemone take a look?",ACCOUNT_ACCESS
+Send as shared mailbox,I need to be able to send from the team shared address and the option is missing.,EMAIL
+Need a password reset,"Hi team, Typing my password gives the wrong password error every time, please reset it. I have tried restarting.",ACCOUNT_ACCESS
+Send as shared mailbox,I need to be able to send from the team shared address and the option is missing. Nothing has changed on my side. Please can you help.,EMAIL
+inbox storage warning,"hi team, a warning appeared that my email storage is almost used up. i am working from home. many thanks, sam.",EMAIL
+pritner not in my list,"hi, please help me connect to the new printer and install the driver. thanks.",PRINTING
+cannot open network folder,i cannot reach the team files on the network drive from home. i have tried restarting. it is quite urgent.,NETWORK_VPN
+Request a new program,Can you add a licence for the design aplpication to my machine?,SOFTWARE
+Request a new program,Can you add a licence for the design application to my machine? I am working from home. Thanks.,SOFTWARE
+Files not updating,"Good morning, The sync icon has been going round for hours with processing changes. Many thanks, Sam.",SOFTWARE
+left my laptop on the train,"hi, i left my bag with my laptop on the train and cannot find it. can someone take a look?",HARDWARE
+Send as shared mailbox,"Hello, I need to be able to send from the team shared address and the option is missing.",EMAIL
+Laptop will not turn on,"Helol, The laptop does not power on at all, the charger light is off. It happened after the weekend. Many thanks, Sam.",HARDWARE
+Camera black in Teams,"Hello, My camera shows a black picture whenever I join a video call. Please can you help.",SOFTWARE
+Not sure who to ask,"Hello, is anyone there? I have a quick question about the office. I am in the office today.",OTHER
+cannot approve sign-in prompt,"hello it, my old handset is gone and the multi-factor request goes nowhere, so i cannot get past the login. nothing has changed on my side.",ACCOUNT_ACCESS
+Building access card,"Hi, My door pass stopped working at the front entrance of the building. No rush.",OTHER
+Undeliverable message,"Hello IT, Outlook shows working offline and nothing I write gets sent. It was fine yesterday. Thanks.",EMAIL
+VPN error from home,"Hi, Remote access to the office will not satrt and the client just spins. I am working from home. Thank you.",NETWORK_VPN
+files not updating,"hi team, the sync icon has been going round for hours with processing changes.",SOFTWARE
+Camera black in Teams,"Hello, My camera shows a black picture whenever I join a video call. Nothing has changed on my side.",SOFTWARE
+outlook disconnected,"hi team, outlook shows disconnected at the btotom while webmail works fien. i have tried restarting. thank you.",EMAIL
+Laptop will not turn on,"Hi, The laptop does not power on at all, the charger light is off. No rush.",HARDWARE
+Need a password reset,"Good morning, Typing my password gives the wrong password error every time, please reset it.",ACCOUNT_ACCESS
+Outlook disconnected,"Hello IT, Oultook shows disconnected at the bottom while webmail works fine. Thank you.",EMAIL
+inbox storage warning,"hi, a warning appeared that my email storage is almost used up.",EMAIL
+Laptop will not turn on,"Good morning, The laptop does not power on at all, the charger light is off. It was fine yesterday.",HARDWARE
+laptop will not turn on,"hi, the laptop does not power on at all, the charger light is off. thanks.",HARDWARE
+print job stuck,"hello, i press print and nothing happens, the queue just fills up. i have tried restarting. please can you help.",PRINTING
+Undeliverable message,"Hi team, Outlook shows working offline and nothing I write gets sent. Many thanks, Sam.",EMAIL
+Flies not updating,"Good morning, The sync icon has been going round for hours with processing changes. This started this morning. No rush.",SOFTWARE
+need a password reset,"hello it, typing my password gives the wrong password error every time, please reset it. no rush.",ACCOUNT_ACCESS
+Need a password reset,"Typing my password gives the wrong password error every time, please rseet it. This started this morning.",ACCOUNT_ACCESS
+Laptop will not turn on,"Hello, The laptop does not power on at all, the charger light is off. I am in the office today. No rush.",HARDWARE
+Change my job title,"Hello, Please update my job title on the staff directory and my signature. This started this morning. Thank you.",OTHER
+Camera black in Teams,"Hello, My camrea shows a black picture whenever I join a video call. It happened after the weekend.",SOFTWARE
+my account is sending spam,"hello, colleagues say they are getting odd emails from my address that i did not write. please can you help.",EMAIL
+Print job stuck,"I press print and nothing happens, the queue just fills up. It happened after the weekend. Many thanks, Sam.",PRINTING
+Change my job title,Please update my job title on the staff directory and my signature. I am working from home. Thank you.,OTHER
+network is down,"good morning, the whole office seems to be offline and nobody can get onilne. it was fine yesterday.",NETWORK_VPN
+Print job stuck,"Good morning, I press print and nothing happens, the queue just fills up. Nothing has changed on my sdie. Please can you help.",PRINTING
+network is down,the whole office seems to be offline and nobody can get online. please can you help.,NETWORK_VPN
+cannot apporve sign-in prompt,"my old handset is gone and the multi-factor request goes nowhere, so i cannot get past the login. i am in the office today. thank you.",ACCOUNT_ACCESS
+disk space low,"hello it, the machine hangs every few minutes and i cannot get any work done.",HARDWARE
+Disk space low,"Hi, The machine hangs every few minutes and I cannot get any work done. I am working from home. Thanks.",HARDWARE
+Send as shared mailbox,"Hello, I need to be able to send from the team shared address and the option is missing. Thank you.",EMAIL
+Request a new program,"Hi team, Can you add a licence for the design application to my machine? Nohting has changed on my side. Many thanks, Sam.",SOFTWARE
+VPN error from home,Remote access to the office will not start and the client just spins. Nothing has changed on my side.,NETWORK_VPN
+Undeliverable message,"Hi, Otulook shows working offline and nothing I write gets sent. I have tried restarting.",EMAIL
+Files not updating,The sync icon has been going round for hours with processing changes. Thanks.,SOFTWARE
+Laptop will not turn on,"Hello IT, The laptop does not power on at all, the charger light is off. No rsuh.",HARDWARE
+My login has been blocked,"Good morning, Sign-in refuses me with a message that the account is disabled until someone unlocks it. I have tried restarting. Can someone take a look?",ACCOUNT_ACCESS
+inbox storage warning,a warning appeared that my email storage is almost used up. it happened after the weekend. thank you.,EMAIL
+Not sure who to ask,"Hello, is anyone there? I have a quick question abuot the office. I am in the office today. No rush.",OTHER
+Cannot open network folder,I cannot reach the team files on the network drive from home. I have tried restarting.,NETWORK_VPN
+Network is down,"Hello IT, The whole office seems to be offline and nobody can get online. I am in the office tdoay. It is quite urgent.",NETWORK_VPN
+Change my job title,"Good morning, Please update my job title on the staff directory and my signature. It was fine yesetrday. Please can you hepl.",OTHER
+disk space low,"hello it, the machine hangs eevry few minutes and i cannot get any work done. i have tried restarting. no rush.",HARDWARE
+cannot approve sign-in prompt,"hello it, my old handset is gone and the multi-factor request goes nowhere, so i cannot get past the login. many thanks, sam.",ACCOUNT_ACCESS
+Laptop will not turn on,"Good morning, The laptop does not power on at all, the charger light is off. It was fine yesterday. Please can you help.",HARDWARE
+Printer not in my list,Please help me connect to the new printer and install the driver. No rush.,PRINTING
+Camera black in Teams,My camera shows a black picture whenever I join a video call. I have tried restarting. It is quite urgent.,SOFTWARE
+Need a password reset,"Hello, Typing my password gives the wrong password error eevry time, please reset it. It is quite urgent.",ACCOUNT_ACCESS
+Disk space low,"Hello, The machine hangs every few minutes and I cannot get any work done. I am working from home. Can someone take a look?",HARDWARE
+My account is sending spam,"Hlelo IT, Colleagues say they are getting odd emails from my address that I did not write. This started this mroning.",EMAIL
+VPN error from home,"Hi team, Remote access to the office will not start and the client just spins. No ruhs.",NETWORK_VPN
+Left my laptop on the train,I left my bag with my laptop on the train and cannot find it. I am in the office today. Can soemone take a look?,HARDWARE
+print job stuck,"hi team, i press print and notihng happens, the queue just fills up. this started this morning. no rush.",PRINTING
+building access card,"hi team, my door pass stopped working at the front entrance of the building. i am working from home. please can you help.",OTHER
+Undeliverable message,"Hi team, Outlook shows working offline and nothing I write gets sent. It was fine yesterday. No rush.",EMAIL
+Send as shared mailbox,I need to be able to send from the team shared address and the option is missing. No rush.,EMAIL
+Cannot open netowrk folder,"Good morning, I cannot reach the team files on the network drive from home. This started this morning. It is quite urgent.",NETWORK_VPN
+send as shared mailbox,"hi, i need to be able to send from the team shared address and the option is missing. i have tried restarting. thanks.",EMAIL
+Print job stuck,"Hi team, I press print and nothing happens, the queue just fills up. I am working from home.",PRINTING
+change my job title,"hello it, please update my job title on the staff directory and my signature. this started this morning. thank you.",OTHER
+Cannot approve sign-in prompt,"Good morning, My old handest is gone and the multi-factor request goes nowhere, so I cannot get past the login. Please can you help.",ACCOUNT_ACCESS
+Laptop will not turn on,"Hello IT, The laptop does not power on at all, the charegr light is off. Nothing has changed on my side. Many thanks, Sam.",HARDWARE
+Print job stuck,"Hello IT, I press print and nothing happens, the quuee just fills up. Nothing has changed on my side.",PRINTING
+camera black in teams,my camera shows a black picture whenever i join a video call. i am in the office today.,SOFTWARE
+Laptop will not turn on,"The laptop does not power on at all, the charger light is off. Can someone take a look?",HARDWARE
+camera black in teams,"hi, my camera sohws a black picture whenever i join a video call. i have tried restartnig. no rush.",SOFTWARE
+Network is down,"The whole office seems to be offline and nobody can get online. Nothing has changed on my side. Many thanks, Sam.",NETWORK_VPN
+Files not updating,"Hello, The sync icon has been going round for hours with processing changse. This started this morning. Please can you help.",SOFTWARE
+left my laptop on the train,i left my bag with my laptop on the train and cannot find it. i am working from home. please can you help.,HARDWARE
+my login has been blocked,sign-in refuses me with a message that the account is disabled until someone unlocks it. please can you help.,ACCOUNT_ACCESS
+inbox storage warning,"good morning, a warning appeared that my email storage is almost used up.",EMAIL
+laptop will not turn on,"hello it, the laptop does not power on at all, the charger light is off.",HARDWARE
+send as shared mailbox,i need to be able to send from the team shared address and the option is missing. i am in the office today. thanks.,EMAIL
+Send as shared mailbox,"Hi, I need to be able to send from the team shared address and the option is missing. I have tried restarting. Many thanks, Sam.",EMAIL
+Inbox storage warnnig,"Hello IT, A warning appeared that my eamil storage is almost used up. It was fine yesterday. No rush.",EMAIL
+Not sure who to ask,"Hi, Hello, is anyone there? I have a quick question about the office. Thanks.",OTHER
+Send as shared mailbox,"I need to be able to send from the team shared address and the option is missing. I am wroking from home. Many thanks, Sam.",EMAIL
+Outlook disconnected,"Good morning, Outlook sohws disconnected at the bottom while webmail works fine. Nothing has changed on my side. Thank you.",EMAIL
+My login has been blocked,"Hello IT, Sign-in refuses me with a message that the account is disabled until someone unlocks it. It is quite urgent.",ACCOUNT_ACCESS
+My acocunt is sending spam,"Hello IT, Colleagues say they are getting odd emails from my address that I did not write. I am working from home. Many thanks, Sam.",EMAIL
+Outlook disconnected,"Hi, Outlook shows disconnected at the bottom while webmail works fine.",EMAIL
+camera black in teams,my camera shows a black picture whenever i join a video call. please can you help.,SOFTWARE
+Laptop will not turn on,"Hi, The laptop does not power on at all, the charger light is off. This started this morning. Thank you.",HARDWARE
+Camera black in Teams,"My camera shows a black picture whenever I join a video call. It was fine yesterday. Many thanks, Sam.",SOFTWARE
+Outlook disconnected,"Hello IT, Outlook shows disconnected at the bottom while webmail works fine. I am in the office today. It is quite urgent.",EMAIL
+Files not updating,The sync icon has been going round for hours with processing changes. I am in the office today. Thank you.,SOFTWARE
+print job stuck,"hello, i press print and nothing happens, the queue just fills up. i have tried restarting. no rush.",PRINTING
+Disk space low,"Hello, The machine hangs every few minutes and I cannot get any work done. It was fine yesterday. Thanks.",HARDWARE
+Left my laptop on the train,"Hello, I left my bag with my laptop on the train and cannot find it. This started this morning. No rush.",HARDWARE
+laptop will not turn on,"the laptop does not power on at all, the charger light is off. i am working from home. thanks.",HARDWARE
+printer not in my list,"hello it, please help me connect to the new printer and install the driver. i have tried restarting.",PRINTING
+VPN error from home,Remote access to the office will not start and the client just spins. This started this morning. Thank you.,NETWORK_VPN
+request a new program,"hi team, can you add a licence for the design application to my machien? can smoeone take a look?",SOFTWARE
+Disk space low,"Hi team, The machine hangs every few minutes and I cannot get any work done. It is quite urgent.",HARDWARE
+camera black in teams,"good morning, my camera shows a black picture whenever i join a video call. i am in the office today.",SOFTWARE
+request a new program,can you add a licence for the design application to my machine? please can you help.,SOFTWARE
+Change my job title,Please update my job title on the staff directory and my signature. This started this morning.,OTHER
+not sure who to ask,"good morning, hello, is anyone there? i have a quick question about the office. this started this morning. thanks.",OTHER
+Not sure who to ask,"Hello, Hello, is anyone there? I have a quick question about the office. I have tried restarting. It is quite urgent.",OTHER
+Files not updating,"Hello, The sync icon has been going round for hours with processing changes. It happened after the weekend.",SOFTWARE
+Not sure who to ask,"Hi, Hello, is anyone there? I have a quick question about the office. This started this morning.",OTHER
+Printer not in my list,"Hello IT, Please help me connect to the new printer and install the driver. It happened after the weekend.",PRINTING
+My login has been blocked,"Hello IT, Sign-in refuses me with a message that the account is disabled unitl someone unlocks it. Many tahnks, Sam.",ACCOUNT_ACCESS
+Undeliverable message,"Good morning, Outlook shows working offline and nothing I write gets sent. I have tried restarting.",EMAIL
+cannot open network folder,"hi team, i cannot reach the team files on the network drive from home.",NETWORK_VPN
+My account is sending spam,"Hello IT, Colleagues say they are getitng odd emails from my address that I did not write. Nothing has changed on my side. Can someone take a look?",EMAIL
+Files not updating,The sync icon has been going round for hours with processing changes. Nothing has changed on my side.,SOFTWARE
+Cannot open network folder,"Good morning, I cannot reach the team files on the network drive from home. Many thanks, Sam.",NETWORK_VPN
+Outlook disconnected,"Hi, Outlook shows disconnected at the bottom while webmail works fine. I am in the office today.",EMAIL
+network is down,"hello, the whole office seems to be offline and nobody can get online. this started this morning. it is quite urgent.",NETWORK_VPN
+Disk space low,"Hi team, The machine hangs every few minutes and I cannot get any work done. This started this morning. No rush.",HARDWARE
+Cannot approve sign-in prompt,"My old handset is gone and the multi-factor request goes nowhere, so I cannot get past the login. Many thanks, Sam.",ACCOUNT_ACCESS
+Disk sapce low,"Hi team, The machine hangs every few minutes and I cannot get any work done. It happened after the weekend.",HARDWARE
+building access card,my door pass stopped worknig at the front entrance of the building. i have tried restarting. it is quite urgent.,OTHER
+files not updating,"hi team, the sync icon has been going round for hours with processing changes. i am in the office today. please can you help.",SOFTWARE
+Change my job title,"Good morning, Please update my job title on the staff dierctory and my signature. Thank you.",OTHER
+outlook disconnected,"hi, outlook shows disconnected at the bottom while webmail works fine. it happened after the weekend. thank you.",EMAIL
+Disk space low,"Good morning, The machine hangs every few minutes and I cannot get any work done. Many thanks, Sam.",HARDWARE
+Network is down,The whole office seems to be offline and nobody can get online. I have tried restarting. Can someone take a look?,NETWORK_VPN
+outlook disconnected,"hello it, outlook shows disconnected at the bottom while webmail works fine. no rush.",EMAIL
+Cannot approve sign-in prompt,"Hello, My old handset is gone and the multi-factor request goes nowhere, so I cannot get past the login. This started this morning. Please can you help.",ACCOUNT_ACCESS
+Inbox storage warning,"Hello IT, A warning appeared that my email storage is almost used up. I have tried restarting. Please can you help.",EMAIL
+cannot approve sign-in prompt,"my old handset is gone and the multi-factor request goes nowhere, so i cannot get past the login. i have tried restarting. thank you.",ACCOUNT_ACCESS
+Need a password reset,"Hi, Typing my paswsord gives the wrong password error every time, please reset it. No rush.",ACCOUNT_ACCESS
+Change my job title,"Hi, Please update my job title on the staff directory and my signature.",OTHER
+Not sure who to ask,"Hello IT, Hello, is anoyne there? I have a quick question about the ofifce. It was fine yesterday.",OTHER
+change my job title,please update my job title on the staff directory and my signature. it happened after the weekend. please can you help.,OTHER
+Send as shared mailbox,"Good morning, I need to be able to send from the team shared address and the option is missing. It happened after the weekend.",EMAIL
+files not updating,"hello, the sync icon has been going round for horus with processing chnages. thanks.",SOFTWARE
+Need a password reset,"Hello, Typing my password gives the wrong password error every time, please reset it. Nothing has changed on my sied.",ACCOUNT_ACCESS
+Network is down,The whole office seems to be offline and nobody can get online. I am working from home.,NETWORK_VPN
+print job sutck,"hi, i press print and nothing happens, the queue just fills up. i am in the office today. can someone take a look?",PRINTING
+Disk space low,"Hi, The machine hangs every few minutes and I cannot get any work done. Thanks.",HARDWARE
+building access card,my door pass stopped worknig at the front entrance of the building. i have tried restarting.,OTHER
+disk space low,the machine hangs every few minutes and i cannot get any work done. i am working from home. can someone take a look?,HARDWARE
+Disk space low,"Hello IT, The machine hangs every few minutes and I cannot get any work done. I am in the office today. Thanks.",HARDWARE
+printer not in my list,"good morning, please help me connect to the new printer and instlal the driver. please can you help.",PRINTING
+building access card,"hi, my door pass stopped working at the front entrance of the building. this started this morning.",OTHER
+Request a new program,"Hlelo IT, Can you add a licence for the design applciation to my machine? I am working from home.",SOFTWARE
+Laptop will not turn on,"The laptop does not poewr on at all, the charger light is off. It was fine yesterday. Please can you help.",HARDWARE
+Request a new program,"Good morning, Can you add a licence for the design application to my machine? I am working from hmoe.",SOFTWARE
+inbox storage warning,a warning appeared that my eamil storage is almost used up.,EMAIL
+Print job stuck,"Good morning, I press print and nothing happens, the queue just fills up.",PRINTING
+vpn error from home,"hello it, remote access to the offcie will not start and the client just spins. i am working from home. many thanks, sam.",NETWORK_VPN
+My login has been blocked,"Hi team, Sign-in refuses me with a message that the account is disabled until someone unlocks it. I am in the office toady. Thank you.",ACCOUNT_ACCESS
+Change my job title,Please update my job title on the staff directory and my signature. Can someone take a look?,OTHER
+undeliverable message,"hello it, outlook shows working offline and nothing i write gets setn. i am working from home. many thanks, sam.",EMAIL
+Send as shared mailbox,"Hello, I need to be able to send from the team shared address and the option is missing. It was fine yesterday. No rush.",EMAIL
+Not sure who to ask,"Hi team, Hello, is anyone there? I have a quick question about the office. Thank you.",OTHER
+not sure who to ask,"good morning, hello, is anynoe there? i have a quick question about the office. it was fine yesterday. many thanks, sam.",OTHER
+Request a new program,"Hello IT, Can you add a licence for the design application to my machine? It happened after the weekend. Many thanks, Sam.",SOFTWARE
+camera black in teams,"hi, my camera shows a black picture whenever i join a video call. nothing has changed on my side. many thanks, sam.",SOFTWARE
+change my job title,"good morning, please update my job title on the staff directory and my signature. it was fine yesterday.",OTHER
+Outlook disconnected,Outlook shows disconnected at the bottom while webmail works fine. I have tried restarting. No rush.,EMAIL
+Send as shared mailbox,"I need to be able to send from the team shared address and the option is missing. I am in the office today. Many thanks, Sam.",EMAIL
+Undeliverable message,"Hello IT, Outlook shows working offline and nothing I write gets sent. It is quite urgent.",EMAIL
+Network is down,The whole office seems to be offline and nobody can get online.,NETWORK_VPN
+Prniter not in my list,"Hello, Please help me connect to the new printer and install the driver. I am worikng from home. Thanks.",PRINTING
+Undeliverable message,Outlook shows working offline and nothing I write gets sent. I have tried restarting. It is quite urgent.,EMAIL
+Cannot approve sign-in prompt,"Hi, My old handset is gone and the multi-factor request goes nowhere, so I cannot get past the login. I am in the office today. It is quite urgent.",ACCOUNT_ACCESS
+send as shared mailbox,"good mornnig, i need to be able to send from the team shared address and the option is missing. i am worikng from home. no rush.",EMAIL
+Disk space low,"Hello IT, The machine hangs every few minutes and I cannot get any work done. Thansk.",HARDWARE
+Request a new program,"Hi team, Can you add a licence for the design application to my machine? I am working from home. Please can you help.",SOFTWARE
+VPN error from home,"Hello IT, Remote access to the office will not start and the client just spins. Nothing has changed on my side.",NETWORK_VPN
+Camera black in Teams,"Good morning, My camera shows a black picture whenever I join a video call. It was fine yesterday. No rush.",SOFTWARE
+Left my laptop on the train,"Hello IT, I left my bag with my laptop on the train and cannot find it.",HARDWARE
+files not updating,the sync icon has been going round for hours with processing changes. i am in the office today.,SOFTWARE
+Not sure who to ask,"Hello, Hello, is anyone there? I have a quick question about the office. I am in the office today. Can someone take a look?",OTHER
+Need a password reset,"Good morning, Typing my password gives the wrong password error every tiem, please reset it. I am in the office today. It is quite urgent.",ACCOUNT_ACCESS
+cannot approve sign-in prompt,"my old handset is gone and the multi-factor request goes nowhere, so i cannot get past the login. i am in the office today.",ACCOUNT_ACCESS
+Laptop will not turn on,"Hello, The laptop does not power on at all, the charger light is off. This started this morning. It is quite urgent.",HARDWARE
+Request a new program,"Good morning, Can you add a licence for the design application to my machine? Thank you.",SOFTWARE
+files not updating,the sync icon has been going round for hours with processing changes. i am wroking from home. can someone take a look?,SOFTWARE
+camera black in teams,"hi, my camera shows a black picture whenever i join a video call. this started this morning. many thanks, sam.",SOFTWARE
+Printer not in my list,Please help me connect to the new printer and install the driver. Thanks.,PRINTING
+Building access card,"Hello IT, My door pass stopped working at the front entrance of the building. I have tried restarting. Thank you.",OTHER
+VPN error from home,"Hi team, Remote access to the office will not start and the client just spins. Can someone take a look?",NETWORK_VPN
+My login has been blocked,"Good morning, Sign-in refuses me with a message that the account is disabled until someone unlocks it. Can someone take a look?",ACCOUNT_ACCESS
+Inbox storage warning,A warning appeared that my email storage is almost used up. I am in the ofifce today. Can someone take a look?,EMAIL
+change my job title,"hello, please update my job title on the staff directory and my signature. i am working from home. thanks.",OTHER
+not sure who to ask,"good morning, hello, is anyone there? i have a quick question about the office. many thanks, sam.",OTHER
+Inbox storage warning,A warning appeaerd that my eamil storage is almost used up. I am in the office today. It is quite urgent.,EMAIL
+Request a new program,"Hi, Can you add a licence for the design application to my machine? Nothing has changed on my side. Thanks.",SOFTWARE
+my login has been blocked,sign-in refuses me with a message that the account is disabled unitl someone unlokcs it. can someone take a look?,ACCOUNT_ACCESS
+outlook disconnected,"hello, outlook shwos disconnected at the bottom while webmail works fine.",EMAIL
+undeliverable message,"good mornnig, outlook shows working offline and nothing i write gets sent. it happened after the weeeknd. thanks.",EMAIL
+VPN error from home,Remote access to the office will not start and the client just spins. It was fine yesterday. Please can you help.,NETWORK_VPN
+Print job stuck,"Hi team, I press print and nothing happens, the queue just fills up. I am working from home. Thanks.",PRINTING
+Reuqest a new program,Can you add a licence for the desgin application to my machine? It happened after the weekend. Thank you.,SOFTWARE
+Undeliverable message,"Hello IT, Outlook shows working offline and nothing I wrtie gets sent. It was fine yesterday.",EMAIL
+laptop will not turn on,"the laptop does not power on at all, the charger light is off. it was fine yesterday. thank you.",HARDWARE
+Outlook dsiconnected,"Hi, Outlook shows disconnected at the bottom while webmail works fine. Please can you help.",EMAIL
+My login has been blocked,"Hello IT, Sign-in refuses me with a message that the account is disabled until someone unlocks it. Please can you help.",ACCOUNT_ACCESS
+Need a password reset,"Good morning, Typing my password gives the wrong password error every time, please reset it. It was fine yesterday. Please can you help.",ACCOUNT_ACCESS
+Network is down,"Hello, The whole office seems to be offline and noobdy can get online. I am in the office today.",NETWORK_VPN
+Network is down,"The whole office seems to be offline and nobdoy can get online. It was fine yesterday. Many thanks, Sam.",NETWORK_VPN
+My account is sending spam,"Hi, Colleagues say they are getting odd emails from my addrses that I did not write. I have tried restarting. Thank you.",EMAIL
+Change my job title,Please update my job title on the staff directory and my signature. This started this morning. Thank you.,OTHER
+Left my laptop on the train,I left my bag with my laptop on the train and cannot find it. This started this morning. Thank you.,HARDWARE
+Network is down,"Hi taem, The whole office seems to be offline and nobody can get online. Thanks.",NETWORK_VPN
+Print job stuck,"I press print and nothing happens, the queue just fills up. Nothing has changed on my side.",PRINTING
+my account is sending spam,"hello it, colleagues say they are getting odd emails from my address that i did not write. nothing has changed on my side. thanks.",EMAIL
+Undeliverable message,"Hi team, Outlook shows working offline and nothing I write gets sent. I have tried restarting. Thanks.",EMAIL

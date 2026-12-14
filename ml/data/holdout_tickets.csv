@@ -1,0 +1,57 @@
+title,description,category
+Cant log in,Tried my usual password three times this morning and now it just says the account is blocked. I have a client call at 10.,ACCOUNT_ACCESS
+Password,Forgot what I changed it to after the last forced update. Can you reset it please,ACCOUNT_ACCESS
+Authenticator,"Got an iPhone 15 yesterday, set it up from backup but the six digit codes do not work any more and the approve button never appears.",ACCOUNT_ACCESS
+Disabled account,Back from two weeks leave and my sign in says my account has been disabled.,ACCOUNT_ACCESS
+Need access reset urgently,"I am locked out of everything, laptop and email. Pretty sure I typed the password wrong too many times.",ACCOUNT_ACCESS
+Verification code never arrives,The text message with the sign in code does not come through since I changed numbers last week.,ACCOUNT_ACCESS
+password expiry,"Got a notice my password runs out tomorrow, how do I change it from home?",ACCOUNT_ACCESS
+MFA reset,"Dropped my phone in a lake. New phone, same number, no authenticator set up. Cannot get into Microsoft 365.",ACCOUNT_ACCESS
+Out of space,Outlook keeps telling me I have reached my storage quota and people say my emails to them are bouncing back.,EMAIL
+Email not going,Everything I send sits in the outbox with a little clock on it. Been like that all afternoon.,EMAIL
+Repeated login box,Outlook on my desktop asks me to sign in again every ten minutes. The webmail is fine.,EMAIL
+Weird email from the bank,"I got an email saying my account is suspended, clicked the button and put my login in. Then realised the address looked wrong.",EMAIL
+Shared inbox,"I was told I now cover accounts@ but I cannot find it anywhere in my Outlook, only get access denied.",EMAIL
+Spam going out,Two customers rang to say they got a strange message from my email address with a link in it. I did not send it.,EMAIL
+attachment too big,Sending a 40MB presentation to a supplier and it comes back as undeliverable.,EMAIL
+Outlook says disconnected,The status bar at the bottom says disconnected and no new mail since lunchtime.,EMAIL
+VPN,Cisco client says connection attempt failed every time I try from my flat.,NETWORK_VPN
+Cannot reach the files,VPN is on and green but when I open the S drive it says Windows cannot access the folder.,NETWORK_VPN
+Internet down in the office,"Everyone on the second floor has lost internet, wifi shows connected though.",NETWORK_VPN
+Wifi issue,My laptop joins the wifi but no page opens. My phone on the same wifi is fine.,NETWORK_VPN
+Remote connection dropping,Working from home and the VPN cuts out every couple of minutes so I keep losing my session.,NETWORK_VPN
+Network drive missing,My mapped drives all have a red x on them since I got home.,NETWORK_VPN
+slow connection,"Internet in the meeting room is crawling and the video calls keep freezing, but it says connected.",NETWORK_VPN
+cant get online,Hotel wifi works but I cannot get to our systems because the work VPN will not connect.,NETWORK_VPN
+Printer says offline,The HP on the ground floor has been showing offline on my computer since this morning.,PRINTING
+Print queue jammed,"I sent a contract to print an hour ago and it is still sitting there, cannot delete it either.",PRINTING
+New starter printer,"First day on my new laptop, how do I get the printer by reception to show up?",PRINTING
+nothing prints,Hit print on Word and the job disappears and no paper comes out.,PRINTING
+Printer driver,Windows keeps asking for a driver for the colour printer when I try to add it.,PRINTING
+Cannot print invoices,"The invoices will not print today, the printer is not responding. Need them for posting by 5.",PRINTING
+add a printer please,"Please can you connect me to the one in the back office, it is not in my list of printers.",PRINTING
+printer spooler,Print spooler service keeps stopping on my machine so nothing gets to the printer.,PRINTING
+Laptop stolen,Someone broke into my car overnight and took my work bag with the laptop in it. Police report on its way.,HARDWARE
+Lost phone,"Left my work mobile in a taxi, it has my company email on it.",HARDWARE
+So slow,My computer takes ten minutes to start and Excel freezes whenever I open anything big. The disk is nearly full too.,HARDWARE
+Screen broken,Knocked my laptop off the desk and the display has a big crack across it.,HARDWARE
+Will not switch on,"Plugged in the charger overnight and now the laptop shows nothing at all, no lights.",HARDWARE
+Keyboard,"The E and R keys on my laptop have stopped working, I am typing a lot with the on-screen keyboard.",HARDWARE
+Not responding,"The machine keeps hanging and saying not responding, I lose my work every day.",HARDWARE
+Dropped my laptop on the train,Left the laptop on the 8:15 train and the station lost property has not got it.,HARDWARE
+OneDrive problem,There is a red circle with a cross on the folder and my colleagues say they cannot see the latest version.,SOFTWARE
+Install request,"I have started in finance and need Excel and the accounting package put on my machine, I cannot install things myself.",SOFTWARE
+Teams call,On Teams people say I sound muted although the microphone icon is on. Headset works elsewhere.,SOFTWARE
+No camera,My video is black in meetings but the camera works in the Windows camera app.,SOFTWARE
+sync stuck,OneDrive says processing changes for the last three days and never finishes.,SOFTWARE
+Adobe licence,"Please can you install Adobe Acrobat Pro for me, my manager has approved the licence.",SOFTWARE
+Cannot hear anything in meetings,"In every Teams meeting I cannot hear the other people, my speakers are on.",SOFTWARE
+software request,Do we have a licence for a PDF editor? I would like it installed on my laptop.,SOFTWARE
+Leave query,Can you check how much holiday I have booked for the rest of the year?,OTHER
+Door pass,My fob does not open the car park barrier or the main door any more.,OTHER
+New chair,The seat of my chair has collapsed and I would like a replacement.,OTHER
+Meeting room,How do I reserve the boardroom for Thursday afternoon for visitors?,OTHER
+Expense query,Who do I send my taxi receipts to for reimbursement?,OTHER
+Staff directory,"My name is spelt wrong on the staff directory, can it be corrected?",OTHER
+Quick question,Not sure if this is the right place but who looks after the kitchen supplies?,OTHER
+Parking,Is there any chance of a parking space while the car park is being resurfaced?,OTHER

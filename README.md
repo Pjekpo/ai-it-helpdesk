@@ -4,14 +4,14 @@ An Upward Forge project: an IT helpdesk for a small business. Staff raise IT tic
 
 ## Status
 
-The project is being built in four steps. This repo currently contains steps 1 and 2.
+The project is being built in four steps. This repo contains all four. Steps 1 to 3 are running; step 4 is written and tested, and the Kubernetes part is only switched on while recording the demo.
 
 | Step | What | Status |
 |---|---|---|
 | 1 | Ticket API in Java 21 and Spring Boot, JUnit tests, Azure SQL, Azure Pipelines | Built and deployed to Azure App Service with Azure SQL |
 | 2 | AI triage and suggested fixes with Azure OpenAI and a knowledge base in Azure AI Search | Built and deployed with Azure OpenAI and Azure AI Search |
 | 3 | SharePoint knowledge base, Teams alerts, Power Apps ticket form, Power Automate cloud flow | Built in Microsoft 365. The custom connector file and the SharePoint import file are in `microsoft-365/` |
-| 4 | PyTorch ticket-category model, AKS deployment, MCP server | Planned |
+| 4 | PyTorch ticket-category model, MCP server, AKS deployment | PyTorch model and MCP server built and tested. AKS files and deploy script written and tested against a fake Azure CLI. The cluster is created only for the demo |
 
 ## Repo layout
 
@@ -19,12 +19,17 @@ The project is being built in four steps. This repo currently contains steps 1 a
 ticket-api/           Spring Boot ticket API, including the AI triage (steps 1 and 2)
 knowledge-base/       Written IT fixes that the AI triage reads (step 2)
 microsoft-365/        Files for Power Platform and SharePoint (step 3)
+ml/                   PyTorch ticket-category model (step 4)
+mcp-server/           MCP server so an AI assistant can work the helpdesk (step 4)
+k8s/                  Kubernetes manifests for AKS (step 4)
+.github/workflows/    Builds the container image (step 4)
 azure-pipelines.yml   Test, build and deploy pipeline
 scripts/              deploy_azure.py: creates the Azure web app and database
                       deploy_ai.py: creates the Azure AI resources and loads the knowledge base
                       check_ai_quota.py: shows which Azure OpenAI models the subscription can use
                       build_connector.py: builds the Power Platform custom connector file from the API
                       export_kb_csv.py: writes the knowledge base as a CSV file for a SharePoint list
+                      deploy_aks.py: creates a small AKS cluster for the demo, deploys the API, tests it, and deletes it
 ```
 
 ## Ticket API
@@ -211,6 +216,28 @@ What was built in Microsoft 365 from those files:
 | Power Apps canvas app `Upward Forge IT Helpdesk` | A form with four boxes and a Raise ticket button. It runs the flow and shows the ticket number, category, priority and suggested fix |
 
 The flow and the app live in the Microsoft 365 tenant, so they are not stored in this repo. The connector file is what rebuilds the link to the API.
+
+## PyTorch model, MCP server and AKS
+
+Step 4 adds three separate pieces.
+
+### PyTorch ticket-category model (`ml/`)
+
+A small PyTorch classifier that predicts a ticket's category from its title and description. The API's AI triage uses Azure OpenAI; this is the comparison: it runs locally in milliseconds, costs nothing per ticket and needs no network, but it only knows seven categories and writes no fix. There are no real tickets for this project, so it is trained on synthetic ones: 89% accuracy on wordings it never saw in training and 79% on 56 hand-written tickets. See `ml/README.md` for how it works, the numbers and the mistakes it makes.
+
+### MCP server (`mcp-server/`)
+
+An MCP server with five tools (create, search, get and resolve ticket, and search the knowledge base) that calls the live API, so an AI assistant such as Claude can work the helpdesk. The API key comes from the `HELPDESK_API_KEY` environment variable and is never printed. See `mcp-server/README.md` for the Claude Desktop setup.
+
+### AKS (`k8s/`, `scripts/deploy_aks.py`, `ticket-api/Dockerfile`)
+
+The same API in a container on Kubernetes.
+
+1. The `Build image` GitHub Action builds `ticket-api/Dockerfile` and pushes `ghcr.io/pjekpo/ai-it-helpdesk-api` on every push to `main` that changes the API. After the first run, set the package to public (GitHub profile > Packages > `ai-it-helpdesk-api` > Package settings > Change visibility), because the cluster pulls it without signing in.
+2. `python scripts/deploy_aks.py up` shows what it will create, waits for "yes", creates a one-node Free tier cluster, deploys the API behind a load balancer and tests it. It needs only the Azure CLI, because kubectl runs through `az aks command invoke`.
+3. `python scripts/deploy_aks.py down` deletes the whole resource group, again after "yes".
+
+The cluster costs money while it exists, so it is created for the demo and deleted straight after. The Azure Container Registry is not used: Azure blocks image builds there on free trial subscriptions, and GitHub's registry costs nothing. The cluster runs on the in-memory H2 database, so tickets are lost when the pod restarts. It shows the deployment, not a second production system. The demo API key is random, saved in `scripts/aks-demo-key.txt` (git-ignored) and never printed.
 
 ## Pipeline
 

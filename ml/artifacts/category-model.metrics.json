@@ -1,0 +1,20 @@
+{
+  "train_tickets": 4520,
+  "validation_tickets": 880,
+  "holdout_tickets": 56,
+  "validation_accuracy": 0.8909,
+  "holdout_accuracy": 0.7857,
+  "holdout_mistakes": {
+    "ACCOUNT_ACCESS -> EMAIL": 1,
+    "ACCOUNT_ACCESS -> NETWORK_VPN": 1,
+    "EMAIL -> ACCOUNT_ACCESS": 1,
+    "NETWORK_VPN -> HARDWARE": 2,
+    "HARDWARE -> SOFTWARE": 1,
+    "SOFTWARE -> NETWORK_VPN": 1,
+    "SOFTWARE -> OTHER": 1,
+    "OTHER -> EMAIL": 3,
+    "OTHER -> HARDWARE": 1
+  },
+  "epochs": 12,
+  "seed": 7
+}

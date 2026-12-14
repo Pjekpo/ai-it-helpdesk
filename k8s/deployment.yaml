@@ -1,0 +1,42 @@
+# The ticket API on Kubernetes. Applied by scripts/deploy_aks.py, which fills in nothing secret:
+# the API key comes from the Secret "helpdesk-api-key" that the script creates.
+# This runs on the in-memory H2 database, so tickets are lost when a pod restarts. It is a demo of the cluster, not a second production system.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: helpdesk-api
+  labels: { app: helpdesk-api }
+spec:
+  replicas: 1
+  selector:
+    matchLabels: { app: helpdesk-api }
+  template:
+    metadata:
+      labels: { app: helpdesk-api }
+    spec:
+      containers:
+        - name: helpdesk-api
+          image: ghcr.io/pjekpo/ai-it-helpdesk-api:latest
+          ports:
+            - containerPort: 8080
+          env:
+            - name: HELPDESK_APIKEY
+              valueFrom:
+                secretKeyRef: { name: helpdesk-api-key, key: api-key }
+          resources:
+            requests: { cpu: 250m, memory: 512Mi }
+            limits: { memory: 768Mi }
+          startupProbe:
+            httpGet: { path: /actuator/health/liveness, port: 8080 }
+            periodSeconds: 5
+            failureThreshold: 36
+          readinessProbe:
+            httpGet: { path: /actuator/health/readiness, port: 8080 }
+            periodSeconds: 10
+          livenessProbe:
+            httpGet: { path: /actuator/health/liveness, port: 8080 }
+            periodSeconds: 20
+          securityContext:
+            allowPrivilegeEscalation: false
+            runAsNonRoot: true
+            capabilities: { drop: [ALL] }
