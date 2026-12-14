@@ -111,6 +111,9 @@ class TicketApiIntegrationTest {
         mockMvc.perform(get("/v3/api-docs"))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.paths['/api/tickets'].post.operationId").value("createTicket"))
+                // The file says what the API really returns: 201 for a new ticket, with the ticket in the body.
+                .andExpect(jsonPath("$.paths['/api/tickets'].post.responses['201']").exists())
+                .andExpect(jsonPath("$.paths['/api/tickets'].post.responses['200']").doesNotExist())
                 .andExpect(jsonPath("$.paths['/api/tickets/{id}/resolve'].post.operationId").value("resolveTicket"));
     }
 }

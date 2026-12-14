@@ -1,0 +1,782 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "Upward Forge Helpdesk",
+    "description": "Create, search, triage, assign, escalate and resolve IT support tickets.",
+    "version": "v1"
+  },
+  "host": "uf-helpdesk-api-1fe090.azurewebsites.net",
+  "basePath": "/",
+  "schemes": [
+    "https"
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/api/kb/search": {
+      "get": {
+        "operationId": "searchKnowledgeBase",
+        "summary": "Find the knowledge base articles that best match a problem",
+        "description": "Find the knowledge base articles that best match a problem",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": true,
+            "x-ms-summary": "Search text",
+            "type": "string",
+            "maxLength": 500
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "x-ms-summary": "Maximum results",
+            "type": "integer",
+            "format": "int32",
+            "default": 3,
+            "minimum": 1,
+            "maximum": 10,
+            "x-ms-visibility": "advanced"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "array",
+              "items": {
+                "$ref": "#/definitions/KbArticle"
+              }
+            }
+          },
+          "default": {
+            "description": "An error. The body says what went wrong.",
+            "schema": {
+              "$ref": "#/definitions/Problem"
+            }
+          }
+        }
+      }
+    },
+    "/api/sla-targets": {
+      "get": {
+        "operationId": "listSlaTargets",
+        "summary": "Response and resolution targets for each priority",
+        "description": "Response and resolution targets for each priority",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "array",
+              "items": {
+                "$ref": "#/definitions/SlaTargetResponse"
+              }
+            }
+          },
+          "default": {
+            "description": "An error. The body says what went wrong.",
+            "schema": {
+              "$ref": "#/definitions/Problem"
+            }
+          }
+        }
+      }
+    },
+    "/api/tickets": {
+      "get": {
+        "operationId": "searchTickets",
+        "summary": "Search tickets, newest first",
+        "description": "Search tickets, newest first. Every filter is optional. q matches the title or description",
+        "parameters": [
+          {
+            "name": "status",
+            "in": "query",
+            "required": false,
+            "x-ms-summary": "Status",
+            "type": "string",
+            "enum": [
+              "OPEN",
+              "IN_PROGRESS",
+              "RESOLVED"
+            ],
+            "x-ms-visibility": "advanced"
+          },
+          {
+            "name": "priority",
+            "in": "query",
+            "required": false,
+            "x-ms-summary": "Priority",
+            "type": "string",
+            "enum": [
+              "LOW",
+              "MEDIUM",
+              "HIGH",
+              "URGENT"
+            ],
+            "x-ms-visibility": "advanced"
+          },
+          {
+            "name": "category",
+            "in": "query",
+            "required": false,
+            "x-ms-summary": "Category",
+            "type": "string",
+            "enum": [
+              "ACCOUNT_ACCESS",
+              "EMAIL",
+              "NETWORK_VPN",
+              "PRINTING",
+              "HARDWARE",
+              "SOFTWARE",
+              "OTHER"
+            ],
+            "x-ms-visibility": "advanced"
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "x-ms-summary": "Search text",
+            "type": "string",
+            "x-ms-visibility": "advanced"
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "x-ms-summary": "Page number",
+            "type": "integer",
+            "format": "int32",
+            "default": 0,
+            "minimum": 0,
+            "x-ms-visibility": "advanced"
+          },
+          {
+            "name": "size",
+            "in": "query",
+            "required": false,
+            "x-ms-summary": "Page size",
+            "type": "integer",
+            "format": "int32",
+            "default": 20,
+            "minimum": 1,
+            "maximum": 100,
+            "x-ms-visibility": "advanced"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/PagedResponseTicketResponse"
+            }
+          },
+          "default": {
+            "description": "An error. The body says what went wrong.",
+            "schema": {
+              "$ref": "#/definitions/Problem"
+            }
+          }
+        }
+      },
+      "post": {
+        "operationId": "createTicket",
+        "summary": "Raise a new ticket",
+        "description": "Raise a new ticket",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/CreateTicketRequest"
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created",
+            "schema": {
+              "$ref": "#/definitions/TicketResponse"
+            }
+          },
+          "default": {
+            "description": "An error. The body says what went wrong.",
+            "schema": {
+              "$ref": "#/definitions/Problem"
+            }
+          }
+        }
+      }
+    },
+    "/api/tickets/{id}": {
+      "get": {
+        "operationId": "getTicket",
+        "summary": "Get one ticket",
+        "description": "Get one ticket",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "x-ms-summary": "Ticket id",
+            "type": "integer",
+            "format": "int64",
+            "x-ms-url-encoding": "single"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/TicketResponse"
+            }
+          },
+          "default": {
+            "description": "An error. The body says what went wrong.",
+            "schema": {
+              "$ref": "#/definitions/Problem"
+            }
+          }
+        }
+      }
+    },
+    "/api/tickets/{id}/assign": {
+      "post": {
+        "operationId": "assignTicket",
+        "summary": "Assign the ticket and mark it in progress",
+        "description": "Assign the ticket and mark it in progress",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "x-ms-summary": "Ticket id",
+            "type": "integer",
+            "format": "int64",
+            "x-ms-url-encoding": "single"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/AssignRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/TicketResponse"
+            }
+          },
+          "default": {
+            "description": "An error. The body says what went wrong.",
+            "schema": {
+              "$ref": "#/definitions/Problem"
+            }
+          }
+        }
+      }
+    },
+    "/api/tickets/{id}/auto-triage": {
+      "post": {
+        "operationId": "autoTriageTicket",
+        "summary": "Let the AI set the category, priority and suggested fix from the knowledge base",
+        "description": "Let the AI set the category, priority and suggested fix from the knowledge base",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "x-ms-summary": "Ticket id",
+            "type": "integer",
+            "format": "int64",
+            "x-ms-url-encoding": "single"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/TicketResponse"
+            }
+          },
+          "default": {
+            "description": "An error. The body says what went wrong.",
+            "schema": {
+              "$ref": "#/definitions/Problem"
+            }
+          }
+        }
+      }
+    },
+    "/api/tickets/{id}/escalate": {
+      "post": {
+        "operationId": "escalateTicket",
+        "summary": "Move the ticket up one escalation level",
+        "description": "Move the ticket up one escalation level",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "x-ms-summary": "Ticket id",
+            "type": "integer",
+            "format": "int64",
+            "x-ms-url-encoding": "single"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/TicketResponse"
+            }
+          },
+          "default": {
+            "description": "An error. The body says what went wrong.",
+            "schema": {
+              "$ref": "#/definitions/Problem"
+            }
+          }
+        }
+      }
+    },
+    "/api/tickets/{id}/resolve": {
+      "post": {
+        "operationId": "resolveTicket",
+        "summary": "Resolve the ticket with a note saying what fixed it",
+        "description": "Resolve the ticket with a note saying what fixed it",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "x-ms-summary": "Ticket id",
+            "type": "integer",
+            "format": "int64",
+            "x-ms-url-encoding": "single"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/ResolveRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/TicketResponse"
+            }
+          },
+          "default": {
+            "description": "An error. The body says what went wrong.",
+            "schema": {
+              "$ref": "#/definitions/Problem"
+            }
+          }
+        }
+      }
+    },
+    "/api/tickets/{id}/triage": {
+      "put": {
+        "operationId": "triageTicket",
+        "summary": "Set the category, priority and suggested fix",
+        "description": "Set the category, priority and suggested fix",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "x-ms-summary": "Ticket id",
+            "type": "integer",
+            "format": "int64",
+            "x-ms-url-encoding": "single"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/TriageRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/TicketResponse"
+            }
+          },
+          "default": {
+            "description": "An error. The body says what went wrong.",
+            "schema": {
+              "$ref": "#/definitions/Problem"
+            }
+          }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "Problem": {
+      "type": "object",
+      "description": "The error format of the API (RFC 9457 problem JSON).",
+      "properties": {
+        "title": {
+          "type": "string",
+          "x-ms-summary": "Error title"
+        },
+        "status": {
+          "type": "integer",
+          "format": "int32",
+          "x-ms-summary": "Status code"
+        },
+        "detail": {
+          "type": "string",
+          "x-ms-summary": "Error detail"
+        }
+      }
+    },
+    "AssignRequest": {
+      "type": "object",
+      "required": [
+        "assignee"
+      ],
+      "properties": {
+        "assignee": {
+          "type": "string",
+          "maxLength": 120,
+          "x-ms-summary": "Assignee"
+        }
+      }
+    },
+    "CreateTicketRequest": {
+      "type": "object",
+      "required": [
+        "description",
+        "requesterEmail",
+        "requesterName",
+        "title"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "maxLength": 200,
+          "x-ms-summary": "Title"
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 4000,
+          "x-ms-summary": "Description"
+        },
+        "requesterName": {
+          "type": "string",
+          "maxLength": 120,
+          "x-ms-summary": "Requester name"
+        },
+        "requesterEmail": {
+          "type": "string",
+          "maxLength": 254,
+          "x-ms-summary": "Requester email"
+        },
+        "priority": {
+          "type": "string",
+          "enum": [
+            "LOW",
+            "MEDIUM",
+            "HIGH",
+            "URGENT"
+          ],
+          "x-ms-summary": "Priority"
+        }
+      }
+    },
+    "KbArticle": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "x-ms-summary": "Ticket id"
+        },
+        "title": {
+          "type": "string",
+          "x-ms-summary": "Title"
+        },
+        "category": {
+          "type": "string",
+          "x-ms-summary": "Category"
+        },
+        "content": {
+          "type": "string",
+          "x-ms-summary": "Content"
+        }
+      }
+    },
+    "PagedResponseTicketResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/TicketResponse"
+          },
+          "x-ms-summary": "Items"
+        },
+        "page": {
+          "type": "integer",
+          "format": "int32",
+          "x-ms-summary": "Page number"
+        },
+        "size": {
+          "type": "integer",
+          "format": "int32",
+          "x-ms-summary": "Page size"
+        },
+        "totalItems": {
+          "type": "integer",
+          "format": "int64",
+          "x-ms-summary": "Total items"
+        },
+        "totalPages": {
+          "type": "integer",
+          "format": "int32",
+          "x-ms-summary": "Total pages"
+        }
+      }
+    },
+    "ResolveRequest": {
+      "type": "object",
+      "required": [
+        "resolutionNotes"
+      ],
+      "properties": {
+        "resolutionNotes": {
+          "type": "string",
+          "maxLength": 4000,
+          "x-ms-summary": "Resolution notes"
+        }
+      }
+    },
+    "SlaTargetResponse": {
+      "type": "object",
+      "properties": {
+        "priority": {
+          "type": "string",
+          "enum": [
+            "LOW",
+            "MEDIUM",
+            "HIGH",
+            "URGENT"
+          ],
+          "x-ms-summary": "Priority"
+        },
+        "responseMinutes": {
+          "type": "integer",
+          "format": "int64",
+          "x-ms-summary": "Response minutes"
+        },
+        "resolutionMinutes": {
+          "type": "integer",
+          "format": "int64",
+          "x-ms-summary": "Resolution minutes"
+        }
+      }
+    },
+    "TicketResponse": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int64",
+          "x-ms-summary": "Ticket id"
+        },
+        "title": {
+          "type": "string",
+          "x-ms-summary": "Title"
+        },
+        "description": {
+          "type": "string",
+          "x-ms-summary": "Description"
+        },
+        "requesterName": {
+          "type": "string",
+          "x-ms-summary": "Requester name"
+        },
+        "requesterEmail": {
+          "type": "string",
+          "x-ms-summary": "Requester email"
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "ACCOUNT_ACCESS",
+            "EMAIL",
+            "NETWORK_VPN",
+            "PRINTING",
+            "HARDWARE",
+            "SOFTWARE",
+            "OTHER"
+          ],
+          "x-ms-summary": "Category"
+        },
+        "priority": {
+          "type": "string",
+          "enum": [
+            "LOW",
+            "MEDIUM",
+            "HIGH",
+            "URGENT"
+          ],
+          "x-ms-summary": "Priority"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "OPEN",
+            "IN_PROGRESS",
+            "RESOLVED"
+          ],
+          "x-ms-summary": "Status"
+        },
+        "escalationLevel": {
+          "type": "string",
+          "enum": [
+            "L1",
+            "L2",
+            "L3"
+          ],
+          "x-ms-summary": "Escalation level"
+        },
+        "assignedTo": {
+          "type": "string",
+          "x-ms-summary": "Assigned to"
+        },
+        "suggestedFix": {
+          "type": "string",
+          "x-ms-summary": "Suggested fix"
+        },
+        "triageSource": {
+          "type": "string",
+          "enum": [
+            "MANUAL",
+            "AI"
+          ],
+          "x-ms-summary": "Triage source"
+        },
+        "kbArticles": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "x-ms-summary": "Knowledge base articles"
+        },
+        "resolutionNotes": {
+          "type": "string",
+          "x-ms-summary": "Resolution notes"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "x-ms-summary": "Created at"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "x-ms-summary": "Updated at"
+        },
+        "responseDueAt": {
+          "type": "string",
+          "format": "date-time",
+          "x-ms-summary": "Response due at"
+        },
+        "resolutionDueAt": {
+          "type": "string",
+          "format": "date-time",
+          "x-ms-summary": "Resolution due at"
+        },
+        "firstRespondedAt": {
+          "type": "string",
+          "format": "date-time",
+          "x-ms-summary": "First responded at"
+        },
+        "resolvedAt": {
+          "type": "string",
+          "format": "date-time",
+          "x-ms-summary": "Resolved at"
+        },
+        "responseBreached": {
+          "type": "boolean",
+          "x-ms-summary": "Response breached"
+        },
+        "resolutionBreached": {
+          "type": "boolean",
+          "x-ms-summary": "Resolution breached"
+        }
+      }
+    },
+    "TriageRequest": {
+      "type": "object",
+      "required": [
+        "category",
+        "priority"
+      ],
+      "properties": {
+        "category": {
+          "type": "string",
+          "enum": [
+            "ACCOUNT_ACCESS",
+            "EMAIL",
+            "NETWORK_VPN",
+            "PRINTING",
+            "HARDWARE",
+            "SOFTWARE",
+            "OTHER"
+          ],
+          "x-ms-summary": "Category"
+        },
+        "priority": {
+          "type": "string",
+          "enum": [
+            "LOW",
+            "MEDIUM",
+            "HIGH",
+            "URGENT"
+          ],
+          "x-ms-summary": "Priority"
+        },
+        "suggestedFix": {
+          "type": "string",
+          "maxLength": 4000,
+          "x-ms-summary": "Suggested fix"
+        }
+      }
+    }
+  },
+  "securityDefinitions": {
+    "apiKey": {
+      "type": "apiKey",
+      "in": "header",
+      "name": "X-API-Key"
+    }
+  },
+  "security": [
+    {
+      "apiKey": []
+    }
+  ]
+}

@@ -44,6 +44,10 @@ keywords: printer offline, cannot print, print job stuck
 
 The body has the same four sections in every article: Symptoms (with the usual priority), First-line steps (L1), Admin steps (L2) and Escalate when. The levels match the escalation levels of the ticket API.
 
+## Copying the articles to SharePoint
+
+`scripts/export_kb_csv.py` writes every article to `microsoft-365/it-knowledge-base.csv`, one row per article, with a column for each section. A SharePoint list is created from that file with New list > From CSV. Run the script again after adding or changing an article.
+
 ## Loading the articles into Azure AI Search
 
 `scripts/deploy_ai.py` reads every article in this folder, creates the search index and uploads them. Run it again after adding or changing an article.

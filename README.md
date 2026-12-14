@@ -10,7 +10,7 @@ The project is being built in four steps. This repo currently contains steps 1 a
 |---|---|---|
 | 1 | Ticket API in Java 21 and Spring Boot, JUnit tests, Azure SQL, Azure Pipelines | Built and deployed to Azure App Service with Azure SQL |
 | 2 | AI triage and suggested fixes with Azure OpenAI and a knowledge base in Azure AI Search | Built and deployed with Azure OpenAI and Azure AI Search |
-| 3 | SharePoint knowledge base, Teams alerts, Power Apps ticket form, Power Automate cloud flow | Planned |
+| 3 | SharePoint knowledge base, Teams alerts, Power Apps ticket form, Power Automate cloud flow | Built in Microsoft 365. The custom connector file and the SharePoint import file are in `microsoft-365/` |
 | 4 | PyTorch ticket-category model, AKS deployment, MCP server | Planned |
 
 ## Repo layout
@@ -18,10 +18,13 @@ The project is being built in four steps. This repo currently contains steps 1 a
 ```
 ticket-api/           Spring Boot ticket API, including the AI triage (steps 1 and 2)
 knowledge-base/       Written IT fixes that the AI triage reads (step 2)
+microsoft-365/        Files for Power Platform and SharePoint (step 3)
 azure-pipelines.yml   Test, build and deploy pipeline
 scripts/              deploy_azure.py: creates the Azure web app and database
                       deploy_ai.py: creates the Azure AI resources and loads the knowledge base
                       check_ai_quota.py: shows which Azure OpenAI models the subscription can use
+                      build_connector.py: builds the Power Platform custom connector file from the API
+                      export_kb_csv.py: writes the knowledge base as a CSV file for a SharePoint list
 ```
 
 ## Ticket API
@@ -188,6 +191,26 @@ Sign in with the Azure CLI (`az login`), then run `python scripts/deploy_ai.py`.
 - sets the environment variables above on the web app
 
 It shows what it will do and waits for "yes" before changing anything. Run it again after adding or changing an article.
+
+## Microsoft 365 and Power Platform
+
+Step 3 connects the ticket API to Microsoft 365. Two files in this repo make it possible:
+
+| File | What it is for | Rebuilt by |
+|---|---|---|
+| `microsoft-365/helpdesk-connector.swagger.json` | The custom connector definition that lets Power Automate and Power Apps call the ticket API with the API key. Power Platform custom connectors only accept OpenAPI 2.0, so the file is converted from the API's own OpenAPI 3.1 document | `python scripts/build_connector.py` |
+| `microsoft-365/it-knowledge-base.csv` | The knowledge base as one row per article, for creating a SharePoint list with New list > From CSV | `python scripts/export_kb_csv.py` |
+
+What was built in Microsoft 365 from those files:
+
+| Part | What it does |
+|---|---|
+| SharePoint list `it-knowledge-base` | The knowledge base articles, created from the CSV file, on the IT Helpdesk team site |
+| Custom connector `Upward Forge Helpdesk` | Created from the swagger file. Power Automate and Power Apps call the ticket API through it with the API key |
+| Power Automate flow `Raise and triage ticket` | Called from Power Apps with a title, description, requester name and requester email. It raises the ticket, asks the API to triage it with AI, and if the priority is `URGENT` it posts a message to the Urgent tickets channel in the IT Helpdesk team in Microsoft Teams. It then returns the ticket number, category, priority and suggested fix |
+| Power Apps canvas app `Upward Forge IT Helpdesk` | A form with four boxes and a Raise ticket button. It runs the flow and shows the ticket number, category, priority and suggested fix |
+
+The flow and the app live in the Microsoft 365 tenant, so they are not stored in this repo. The connector file is what rebuilds the link to the API.
 
 ## Pipeline
 

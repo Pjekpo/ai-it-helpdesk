@@ -3,6 +3,7 @@ package com.upwardforge.helpdesk.ticket;
 import java.net.URI;
 
 import io.swagger.v3.oas.annotations.Operation;
+import io.swagger.v3.oas.annotations.responses.ApiResponse;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.Max;
@@ -40,6 +41,7 @@ public class TicketController {
 
     @PostMapping
     @Operation(operationId = "createTicket", summary = "Raise a new ticket")
+    @ApiResponse(responseCode = "201", description = "Created")
     public ResponseEntity<TicketResponse> create(@Valid @RequestBody CreateTicketRequest request) {
         TicketResponse created = service.create(request);
         URI location = ServletUriComponentsBuilder.fromCurrentRequest()
