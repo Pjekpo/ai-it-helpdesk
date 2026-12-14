@@ -4,14 +4,14 @@ An Upward Forge project: an IT helpdesk for a small business. Staff raise IT tic
 
 ## Status
 
-The project is being built in four steps. This repo contains all four. Steps 1 to 3 are running; step 4 is written and tested, and the Kubernetes part is only switched on while recording the demo.
+The project was built in four steps. This repo contains all four. Steps 1 to 3 are running; step 4 is built and tested, and the Kubernetes part ran on Azure for the recorded demo and was then deleted.
 
 | Step | What | Status |
 |---|---|---|
 | 1 | Ticket API in Java 21 and Spring Boot, JUnit tests, Azure SQL, Azure Pipelines | Built and deployed to Azure App Service with Azure SQL |
 | 2 | AI triage and suggested fixes with Azure OpenAI and a knowledge base in Azure AI Search | Built and deployed with Azure OpenAI and Azure AI Search |
 | 3 | SharePoint knowledge base, Teams alerts, Power Apps ticket form, Power Automate cloud flow | Built in Microsoft 365. The custom connector file and the SharePoint import file are in `microsoft-365/` |
-| 4 | PyTorch ticket-category model, MCP server, AKS deployment | PyTorch model and MCP server built and tested. AKS files and deploy script written and tested against a fake Azure CLI. The cluster is created only for the demo |
+| 4 | PyTorch ticket-category model, MCP server, AKS deployment | PyTorch model and MCP server built and tested. The AKS deployment ran on a real one-node cluster and passed its five checks; the recording is in `demo/`. The cluster was deleted afterwards, because it costs money while it exists. The deploy script is also tested against a fake Azure CLI |
 
 ## Repo layout
 
