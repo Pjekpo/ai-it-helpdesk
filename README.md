@@ -22,6 +22,7 @@ microsoft-365/        Files for Power Platform and SharePoint (step 3)
 ml/                   PyTorch ticket-category model (step 4)
 mcp-server/           MCP server so an AI assistant can work the helpdesk (step 4)
 k8s/                  Kubernetes manifests for AKS (step 4)
+demo/                 Recording of the AKS demo (step 4)
 .github/workflows/    Builds the container image (step 4)
 azure-pipelines.yml   Test, build and deploy pipeline
 scripts/              deploy_azure.py: creates the Azure web app and database
@@ -238,6 +239,8 @@ The same API in a container on Kubernetes.
 3. `python scripts/deploy_aks.py down` deletes the whole resource group, again after "yes".
 
 The cluster costs money while it exists, so it is created for the demo and deleted straight after. The Azure Container Registry is not used: Azure blocks image builds there on free trial subscriptions, and GitHub's registry costs nothing. The cluster runs on the in-memory H2 database, so tickets are lost when the pod restarts. It shows the deployment, not a second production system. The demo API key is random, saved in `scripts/aks-demo-key.txt` (git-ignored) and never printed.
+
+`demo/helpdesk-aks-demo.mp4` is a two-minute recording of that demo: the image build on GitHub, `deploy_aks.py up` passing its five checks, a ticket created and read back through Swagger on the cluster's public address, and the cluster in the Azure portal. Account details and the demo API key are blurred.
 
 ## Pipeline
 
