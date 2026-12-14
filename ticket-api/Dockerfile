@@ -1,5 +1,5 @@
 # Builds the ticket API into a small image. Run from the repo root: docker build -t helpdesk-api ticket-api
-FROM eclipse-temurin:21-jdk AS build
+FROM --platform=$BUILDPLATFORM eclipse-temurin:21-jdk AS build
 WORKDIR /src
 COPY .mvn/ .mvn/
 COPY mvnw pom.xml ./

@@ -131,8 +131,12 @@ def kubectl(command, files=()):
     args = ["aks", "command", "invoke", "-g", RESOURCE_GROUP, "-n", CLUSTER, "--command", command]
     for path in files:
         args += ["--file", str(path)]
-    result = az(*args)
-    return int(result.get("exitCode", 1)), (result.get("logs") or "").strip()
+    result = az(*args) or {}
+    logs = (result.get("logs") or "").strip()
+    if result.get("exitCode") is None:
+        # Azure gave no exit code: the command did not finish (timed out or was still running).
+        return 1, "The command did not finish (state: " + str(result.get("provisioningState")) + "). " + logs
+    return int(result["exitCode"]), logs
 
 
 def wait_for_address(attempts=30, pause=10, run=kubectl, sleep=time.sleep):
